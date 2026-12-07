@@ -1,0 +1,11 @@
+{
+  "git_commit": "5e57e7524b4092ddca97cc83764386e610aa811a",
+  "seed": 0,
+  "split_file": "C:\\develop\\Belegarbeit\\data\\metadata\\splits\\A_seed0.json",
+  "split_file_sha256": "a74708e72037563444c39d5363c343aa36eb56145fac04b1b5a8b2c0a3b6cbc8",
+  "id_counts": {
+    "train": 145,
+    "val": 30,
+    "test": 32
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "address_map": {
+    "wiki/concepts/2D-pose-estimation-validation.md": "c-000006",
+    "wiki/concepts/Data-augmentation-and-domain-generalization.md": "c-000017",
+    "wiki/concepts/Table-tennis-biomechanics.md": "c-000004",
+    "wiki/concepts/Temporal-stroke-classification.md": "c-000005",
+    "wiki/entities/OpenPose.md": "l-000007",
+    "wiki/entities/Temporal-Convolutional-Network.md": "l-000008",
+    "wiki/sources/A-survey-on-image-data-augmentation-for-deep-learning.md": "c-000014",
+    "wiki/sources/Adam-method-stochastic-optimization.md": "c-000027",
+    "wiki/sources/BlazePose-on-device-real-time-body-pose-tracking.md": "c-000012",
+    "wiki/sources/Camera-based-pose-estimation-sport-review-2021.md": "c-000025",
+    "wiki/sources/Comparative-analysis-pose-estimation-mobile-devices.md": "c-000029",
+    "wiki/sources/Comparative-analysis-skeleton-based-human-pose-estimation.md": "c-000032",
+    "wiki/sources/ConvLSTM-table-tennis-stroke-classification.md": "c-000020",
+    "wiki/sources/Deep-learning-human-pose-estimation-in-sport-review-2025.md": "c-000024",
+    "wiki/sources/Generic-convolutional-recurrent-sequence-modeling-TCN.md": "c-000028",
+    "wiki/sources/How-transferable-are-features-in-deep-neural-networks.md": "c-000011",
+    "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md": "c-000033",
+    "wiki/sources/Long-term-temporal-convolutions-for-action-recognition.md": "c-000010",
+    "wiki/sources/Physiology-biomechanics-and-injuries-in-table-tennis.md": "c-000001",
+    "wiki/sources/Player-performance-analysis-table-tennis-action-recognition.md": "c-000019",
+    "wiki/sources/Pose-estimation-table-tennis-stroke-classification-MediaEval2020.md": "c-000022",
+    "wiki/sources/PoseAug-differentiable-pose-augmentation-framework-for-3D-pose-estimation.md": "c-000009",
+    "wiki/sources/Random-forests-Breiman-2001.md": "c-000030",
+    "wiki/sources/Skeleton-action-recognition-data-augmentation-study.md": "c-000021",
+    "wiki/sources/Sports-pose-estimation-validation-study.md": "c-000023",
+    "wiki/sources/Sports-video-classification-table-tennis-MediaEval2020.md": "c-000026",
+    "wiki/sources/Sports-video-fine-grained-table-tennis-stroke-detection-classification.md": "c-000013",
+    "wiki/sources/Stroke-classification-in-table-tennis-as-a-multi-label-task.md": "c-000016",
+    "wiki/sources/Support-vector-networks-Cortes-Vapnik-1995.md": "c-000031",
+    "wiki/sources/Table-tennis-stroke-recognition-using-2D-pose.md": "c-000002",
+    "wiki/sources/Table-tennis-tutor-multimodal-forehand-stroke-classification.md": "c-000015",
+    "wiki/sources/Two-dimensional-video-based-gait-analysis.md": "c-000003",
+    "wiki/sources/Two-stream-network-stroke-detection-table-tennis.md": "c-000018"
+  },
+  "description": "Ingest delta tracker. Source payloads are create-only.",
+  "sources": {
+    "src-14824ad4f3564a82d190": {
+      "path": ".raw/captured/section_2/10.1109_cvpr46437.2021.00847.pdf",
+      "sha256": "70da3b9556720845c1969e72cb2770988aab23ffd8977d091a49e4e311c84025",
+      "title": "PoseAug: A Differentiable Pose Augmentation Framework for 3D Human Pose Estimation"
+    },
+    "src-1d07f767af84c731183d": {
+      "path": ".raw/captured/section_3/Sports_Video_Classification_Classification_of_Strokes_in_Table_Tennis_MediaEval_2020.pdf",
+      "sha256": "66d33412782e63173e42005902f3c4b14d08cd86bb22270735b7adf5b1df6841",
+      "title": "Sports Video Classification: Classification of Strokes in Table Tennis (MediaEval 2020)"
+    },
+    "src-2268333468b669d4aec9": {
+      "pages_created": [
+        "wiki/sources/Comparative-analysis-skeleton-based-human-pose-estimation.md"
+      ],
+      "path": ".raw/captured/section_4/futureinternet-14-00380-v2.pdf",
+      "sha256": "7cbb980f30810646ba0ff076e3b84e50e3278ddb6aadae9bbe6390b7180cedad",
+      "title": "Comparative Analysis of Skeleton-Based Human Pose Estimation"
+    },
+    "src-26c99aa2122174447d16": {
+      "path": ".raw/captured/section_3/computers-13-00332.pdf",
+      "sha256": "0ef143e1eafdf9e5c4e3e9fd2d36fee81a07aea15320a24b93ce0b0923fb09a4",
+      "title": "Player Performance Analysis in Table Tennis Through Human Action Recognition"
+    },
+    "src-28d79020a08752af9ddf": {
+      "pages_created": [
+        "wiki/sources/Support-vector-networks-Cortes-Vapnik-1995.md"
+      ],
+      "path": ".raw/captured/section_4/BF00994018.pdf",
+      "sha256": "4aed6fc3d300ce7552b341e3e01f3d795aa437de1045c022e6ee0b4309492531",
+      "title": "Support-Vector Networks"
+    },
+    "src-2ac11660d571ab380078": {
+      "path": ".raw/captured/section_3/Leveraging_Human_Pose_Estimation_Model_for_Stroke_Classification_in_Table_Tennis.pdf",
+      "sha256": "3c5166f2334eedcea0d18bd2fb376d9be978147c3ee766a5b99fd13398f85efb",
+      "title": "Leveraging Human Pose Estimation Model for Stroke Classification in Table Tennis"
+    },
+    "src-2b5f9b9954969a896003": {
+      "path": ".raw/captured/section_3/s12283-024-00460-w.pdf",
+      "sha256": "105686ccdce674e57ab003ad568c2f3023c879f5571691f3f7c8eb20a8a6834d",
+      "title": "The Potential of Human Pose Estimation for Motion Capture in Sports: A Validation Study"
+    },
+    "src-300def5d3c2790629843": {
+      "path": ".raw/captured/section_2/sensors-25-00834.pdf",
+      "sha256": "02ac53ebf64039e4a727b6da9e746f641c70751cfe62f3d15c22ec43300d77da",
+      "title": "Stroke Classification in Table Tennis as a Multi-Label Classification Task with Two Labels Per Stroke"
+    },
+    "src-364f0dddbde8908d5ec7": {
+      "path": ".raw/captured/section_1/10.1109_cvprw53098.2021.00515.pdf",
+      "sha256": "de46aa4bf4770ab088a4099179b838e4209f39a3885ea2e0c119856e25678e37",
+      "title": "Table Tennis Stroke Recognition Using Two-Dimensional Human Pose Estimation"
+    },
+    "src-5999d4babfe156fbaad9": {
+      "pages_created": [
+        "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md"
+      ],
+      "path": ".raw/captured/section_4/2406.17443v1.pdf",
+      "sha256": "09898a31463d2dd9fe01807554daa88b6f66c2ecb6dbf3e5328be5be2df62a94",
+      "title": "Using joint angles based on the international biomechanical standards for human action recognition and related tasks"
+    },
+    "src-5c3965aefa2f70be322b": {
+      "path": ".raw/captured/section_2/10.48550_arxiv.1411.1792.pdf",
+      "sha256": "f8b04d6930698325115e5154c74071aa76a74b73f035d065552108625d2576f7",
+      "title": "How transferable are features in deep neural networks?"
+    },
+    "src-67135a5baee184a18ca5": {
+      "pages_created": [
+        "wiki/sources/Comparative-analysis-pose-estimation-mobile-devices.md"
+      ],
+      "path": ".raw/captured/section_4/39.01_11.pdf",
+      "sha256": "a4d9181222c9efded70623b52b6fbd5c444ca25cd169069fea81cb682a06c18d",
+      "title": "Comparative Analysis of OpenPose, PoseNet, and MoveNet Models for Pose Estimation in Mobile Devices"
+    },
+    "src-728998f00826b920aeb4": {
+      "path": ".raw/captured/section_2/s40537-019-0197-0.pdf",
+      "sha256": "b4b2f056594b092b19d91dc3469ef35006cae3979f21a201455555f2d78ab905",
+      "title": "A survey on Image Data Augmentation for Deep Learning"
+    },
+    "src-91346db50ec877ca0c2e": {
+      "path": ".raw/captured/section_1/10.1371_journal.pcbi.1008935.pdf",
+      "sha256": "37247b136118a20d3fa58e7d88f6808092655891768fb064c58b2fb70de88979",
+      "title": "Two-dimensional video-based analysis of human gait using pose estimation"
+    },
+    "src-9326ff848fdfa5523fb3": {
+      "path": ".raw/captured/section_3/sensors-21-05996-v3.pdf",
+      "sha256": "b2b91772904de4f86a5c36c42c58bb3864b61360b4954f5bf7597470ab085cab",
+      "title": "A Systematic Review of the Application of Camera-Based Human Pose Estimation in the Field of Sport and Physical Exercise"
+    },
+    "src-96a89b862ed75443bba6": {
+      "pages_created": [
+        "wiki/sources/Generic-convolutional-recurrent-sequence-modeling-TCN.md"
+      ],
+      "path": ".raw/captured/section_4/1803.01271v2.pdf",
+      "sha256": "f7e5df08b234f1c395ff4f7b3597b28f170fc9d70af388be5b645bfc4456f42b",
+      "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling"
+    },
+    "src-b97abd4a9df28843a1c2": {
+      "path": ".raw/captured/section_2/10.48550_arxiv.2112.11384.pdf",
+      "sha256": "489962b2f2b60a3168788f8fdfca6cae039a4decd6bea832048fcd1662c692b5",
+      "title": "Sports Video: Fine-Grained Action Detection and Classification of Table Tennis Strokes from Videos for MediaEval 2021"
+    },
+    "src-cc85e0b271f953b9129a": {
+      "pages_created": [
+        "wiki/sources/Adam-method-stochastic-optimization.md"
+      ],
+      "path": ".raw/captured/section_4/1412.6980v9.pdf",
+      "sha256": "eab9c73ae2ceda884b94830bda99312254bac4806f6c9f045cbab90721ecda31",
+      "title": "Adam: A Method for Stochastic Optimization"
+    },
+    "src-ce0e0c4340e1c5abee19": {
+      "pages_created": [
+        "wiki/sources/Random-forests-Breiman-2001.md"
+      ],
+      "path": ".raw/captured/section_4/A_1010933404324.pdf",
+      "sha256": "3ad0f6182280e8c0f763527be85d41bce08f6e4d1de3f8c674098f0de31138ce",
+      "title": "Random Forests"
+    },
+    "src-d776d8e2db5b08a771c6": {
+      "path": ".raw/captured/section_3/s40798-025-00953-3.pdf",
+      "sha256": "36929a9969f153d163f567b6c195098890bb1706cdd181e81fb592d69d2c9fa9",
+      "title": "The Application of Deep Learning Human Pose Estimation in Sport: A Systematic Review"
+    },
+    "src-d7fae439171d00585519": {
+      "path": ".raw/captured/section_2/10.1109_tpami.2017.2712608.pdf",
+      "sha256": "f271e390e8dbc260ccfa0fd81a213f527e00a00d74e2a0406ae0686ffbd0dec9",
+      "title": "Long-Term Temporal Convolutions for Action Recognition"
+    },
+    "src-da8139d8558abc67808c": {
+      "path": ".raw/captured/section_1/10.1016_j.scispo.2020.04.007.pdf",
+      "sha256": "4f9334507924283e517408314d4ba760d3978379b63a73f83fefe0ed5b4232e6",
+      "title": "Physiology, biomechanics and injuries in table tennis: A systematic review"
+    },
+    "src-df8203dbf82df178c7ce": {
+      "path": ".raw/captured/section_2/sensors-21-03121-v2.pdf",
+      "sha256": "918c987005c3f179436ebad9885220259b61f087a12bb16f51d8f931944d9b40",
+      "title": "Table Tennis Tutor: Forehand Strokes Classification Based on Multimodal Data and Neural Networks"
+    },
+    "src-e46626751a83bd9d7247": {
+      "path": ".raw/captured/section_2/10.48550_arxiv.2006.10204.pdf",
+      "sha256": "090710259c2160bcd144d47b6767c52c9d8b4f092c4211549881bab0707ad901",
+      "title": "BlazePose: On-device Real-time Body Pose tracking"
+    },
+    "src-f222cf877b3aabe27cf1": {
+      "path": ".raw/captured/section_3/electronics-13-00747.pdf",
+      "sha256": "603095ad5162c31f32ee5ead97701b0f9c1488b59daf32d5dce31f2aa7486721",
+      "title": "Enhancing Human Action Recognition with 3D Skeleton Data: A Comprehensive Study of Deep Learning and Data Augmentation"
+    },
+    "src-f60e1be6e1085675b1c4": {
+      "path": ".raw/captured/section_3/10.48550_arxiv.2112.12073.pdf",
+      "sha256": "9350a568bcf6e63dd8bfdd3a94335c63ee3014aa6c34e8caa737718bd05a683a",
+      "title": "Two Stream Network for Stroke Detection in Table Tennis"
+    },
+    "src-fb25e506267f3d8e5bfc": {
+      "path": ".raw/captured/section_3/ConvLSTM_for_Table_Tennis_Stroke_Classification.pdf",
+      "sha256": "474c38f745989350f1483bf1941f7e44ed0f0e502f0c93238e06362230134f6c",
+      "title": "ConvLSTM for Table Tennis Stroke Classification"
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,183 @@
+{
+  "active_labels": [
+    "vh_counter",
+    "bh_konter",
+    "vh_topspin",
+    "bh_topspin"
+  ],
+  "candidate_model_version": "b2a1da66cd40b4f8",
+  "evaluation_timestamp": "2026-10-21T22:44:56.566604Z",
+  "feature_names": [
+    "left_elbow_mean",
+    "left_elbow_std",
+    "left_elbow_min",
+    "left_elbow_max",
+    "left_elbow_slope",
+    "right_elbow_mean",
+    "right_elbow_std",
+    "right_elbow_min",
+    "right_elbow_max",
+    "right_elbow_slope",
+    "left_knee_mean",
+    "left_knee_std",
+    "left_knee_min",
+    "left_knee_max",
+    "left_knee_slope",
+    "right_knee_mean",
+    "right_knee_std",
+    "right_knee_min",
+    "right_knee_max",
+    "right_knee_slope",
+    "left_shoulder_mean",
+    "left_shoulder_std",
+    "left_shoulder_min",
+    "left_shoulder_max",
+    "left_shoulder_slope",
+    "right_shoulder_mean",
+    "right_shoulder_std",
+    "right_shoulder_min",
+    "right_shoulder_max",
+    "right_shoulder_slope",
+    "left_hip_mean",
+    "left_hip_std",
+    "left_hip_min",
+    "left_hip_max",
+    "left_hip_slope",
+    "right_hip_mean",
+    "right_hip_std",
+    "right_hip_min",
+    "right_hip_max",
+    "right_hip_slope",
+    "torso_tilt_mean",
+    "torso_tilt_std",
+    "torso_tilt_min",
+    "torso_tilt_max",
+    "torso_tilt_slope"
+  ],
+  "metrics": {
+    "accuracy": 0.9523809523809523,
+    "confusion_matrix": [
+      [
+        9,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        13,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8
+      ]
+    ],
+    "labels": [
+      "vh_counter",
+      "bh_konter",
+      "vh_topspin",
+      "bh_topspin"
+    ],
+    "macro_f1": 0.9522727272727273,
+    "per_class": {
+      "bh_konter": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "bh_topspin": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "vh_counter": {
+        "f1": 0.9,
+        "precision": 0.9,
+        "recall": 0.9
+      },
+      "vh_topspin": {
+        "f1": 0.9090909090909091,
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091
+      }
+    },
+    "per_class_f1": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 0.9,
+      "vh_topspin": 0.9090909090909091
+    },
+    "per_class_precision": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 0.9,
+      "vh_topspin": 0.9090909090909091
+    },
+    "per_class_recall": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 0.9,
+      "vh_topspin": 0.9090909090909091
+    }
+  },
+  "model": "random_forest",
+  "model_version": "b2a1da66cd40b4f8",
+  "ordered_feature_names": [
+    "left_elbow_mean",
+    "left_elbow_std",
+    "left_elbow_min",
+    "left_elbow_max",
+    "left_elbow_slope",
+    "right_elbow_mean",
+    "right_elbow_std",
+    "right_elbow_min",
+    "right_elbow_max",
+    "right_elbow_slope",
+    "left_knee_mean",
+    "left_knee_std",
+    "left_knee_min",
+    "left_knee_max",
+    "left_knee_slope",
+    "right_knee_mean",
+    "right_knee_std",
+    "right_knee_min",
+    "right_knee_max",
+    "right_knee_slope",
+    "left_shoulder_mean",
+    "left_shoulder_std",
+    "left_shoulder_min",
+    "left_shoulder_max",
+    "left_shoulder_slope",
+    "right_shoulder_mean",
+    "right_shoulder_std",
+    "right_shoulder_min",
+    "right_shoulder_max",
+    "right_shoulder_slope",
+    "left_hip_mean",
+    "left_hip_std",
+    "left_hip_min",
+    "left_hip_max",
+    "left_hip_slope",
+    "right_hip_mean",
+    "right_hip_std",
+    "right_hip_min",
+    "right_hip_max",
+    "right_hip_slope",
+    "torso_tilt_mean",
+    "torso_tilt_std",
+    "torso_tilt_min",
+    "torso_tilt_max",
+    "torso_tilt_slope"
+  ],
+  "test_evaluation": true
+}

@@ -1,0 +1,8 @@
+# Ignoriere alle Dateien und Ordner innerhalb von 'data', 
+# aber tracke diese .gitignore-Datei selbst.
+
+/processed
+/raw
+/poses
+/archieve/*.mp4
+!.gitignore

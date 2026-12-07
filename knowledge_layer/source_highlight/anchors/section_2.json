@@ -1,0 +1,28 @@
+{
+  "source_dir": "knowledge_layer/vault/.raw/captured/section_2",
+  "output_dir": "knowledge_layer/vault/.raw/highlighted/section_2",
+  "anchors": [
+    {"id": "bp-33-keypoints", "pdf": "10.48550_arxiv.2006.10204.pdf", "page": 1, "claim": "BlazePose: 33 keypoints, >30 fps on Pixel 2", "quote": "the network produces 33 body keypoints for a single person and runs at over 30 frames per second on a Pixel 2 phone."},
+    {"id": "kul-blur", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 4, "claim": "Table tennis strokes produce blurred frames", "quote": "Table tennis strokes executed by players are very quick and hence, result in slightly blurred frames in a video."},
+    {"id": "kul-skeleton", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 4, "claim": "2D pose estimation per frame yields skeleton", "quote": "Using 2D pose estimation on each frame of a video sequence, we obtain a skeleton of the player's position at each time step."},
+    {"id": "kul-flip", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 4, "claim": "Left-handed coordinates flipped along x-axis", "quote": "To be able to input left handed players' data, the coordinates were flipped along the x-axis by subtracting the original x-coordinate from the width of the video resolution."},
+    {"id": "kul-flatten", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 5, "claim": "Data flattened to 800 features per video", "quote": "we first flattened this data making it 800 (100x8) features per video in the dataset."},
+    {"id": "kul-eliminates-time", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 5, "claim": "Flattening eliminates temporal dimension", "quote": "The flattened representation eliminates the temporal dimension of the pose estimation data."},
+    {"id": "kul-temporal-not-necessary", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 6, "claim": "Temporality not necessary for stroke classification", "quote": "The temporality of the pose estimation data being in its own independent dimension is not necessary for the purpose of stroke classification."},
+    {"id": "martin-boundaries", "pdf": "10.48550_arxiv.2112.11384.pdf", "page": 1, "claim": "Known temporal boundaries per stroke", "quote": "with known temporal boundaries for each stroke"},
+    {"id": "martin-untrimmed", "pdf": "10.48550_arxiv.2112.11384.pdf", "page": 1, "claim": "Detection from untrimmed videos without annotations", "quote": "a detection challenge from untrimmed videos without annotations"},
+    {"id": "martin-intersimilarity", "pdf": "10.48550_arxiv.2112.11384.pdf", "page": 1, "claim": "Inter-similarity makes classification challenging", "quote": "The inter-similarity of actions - strokes - in TTStroke-21 makes the classification task challenging"},
+    {"id": "varol-duration", "pdf": "10.1109_tpami.2017.2712608.pdf", "page": 1, "claim": "Human actions last seconds with spatio-temporal structure", "quote": "Typical human actions last several seconds and exhibit characteristic spatio-temporal structure."},
+    {"id": "varol-full-extent", "pdf": "10.1109_tpami.2017.2712608.pdf", "page": 1, "claim": "Short clips fail to model full temporal extent", "quote": "failing to model actions at their full temporal extent"},
+    {"id": "posaug-2d", "pdf": "10.1109_cvpr46437.2021.00847.pdf", "page": 3, "claim": "2D spatial coordinates of J keypoints", "quote": "2D spatial coordinates of J keypoints of the human in the image"},
+    {"id": "posaug-3d", "pdf": "10.1109_cvpr46437.2021.00847.pdf", "page": 3, "claim": "Corresponding 3D joint position in camera coordinates", "quote": "the corresponding 3D joint position in the camera coordinate system"},
+    {"id": "yosinski-transferability", "pdf": "10.48550_arxiv.1411.1792.pdf", "page": 1, "claim": "Transferability decreases with task distance", "quote": "the transferability of features decreases as the distance between the base task and target task increases"},
+    {"id": "yosinski-lingers", "pdf": "10.48550_arxiv.1411.1792.pdf", "page": 1, "claim": "Transfer boost lingers after fine-tuning", "quote": "can produce a boost to generalization that lingers even after fine-tuning to the target dataset"},
+    {"id": "shorten-safety", "pdf": "s40537-019-0197-0.pdf", "page": 7, "claim": "Safety of augmentation = label preservation", "quote": "The safety of a Data Augmentation method refers to its likelihood of preserving the label post-transformation."},
+    {"id": "yosinski-freezing", "pdf": "10.48550_arxiv.1411.1792.pdf", "page": 2, "claim": "Fine-tuning may overfit on small target dataset; features often left frozen", "quote": "If the target dataset is small and the number of parameters is large, fine-tuning may result in overfitting, so the features are often left frozen."},
+    {"id": "shorten-rotations-safe", "pdf": "s40537-019-0197-0.pdf", "page": 7, "claim": "Rotations and flips generally safe on ImageNet", "quote": "For example, rotations and flips are generally safe on ImageNet challenges"},
+    {"id": "shorten-transfer", "pdf": "s40537-019-0197-0.pdf", "page": 3, "claim": "Transfer learning trains on big dataset such as ImageNet", "quote": "Transfer Learning works by training a network on a big dataset such as ImageNet"},
+    {"id": "fujihara-similarity", "pdf": "sensors-25-00834.pdf", "page": 4, "claim": "Strong similarity between classes", "quote": "demonstrating the strong similarity between the classes"},
+    {"id": "fujihara-3d", "pdf": "sensors-25-00834.pdf", "page": 15, "claim": "3D joint coordinates more suitable inputs", "quote": "three-dimensional joint coordinates are more suitable inputs in such cases"}
+  ]
+}

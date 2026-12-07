@@ -1,0 +1,12 @@
+{
+  "source_dir": "knowledge_layer/vault/.raw/captured/section_2",
+  "output_dir": "knowledge_layer/vault/.raw/highlighted/section_5",
+  "anchors": [
+    {"id": "shorten-overfit", "pdf": "s40537-019-0197-0.pdf", "page": 1, "claim": "Heavy reliance on big data to avoid overfitting", "quote": "heavily reliant on big data to avoid overfitting"},
+    {"id": "shorten-root", "pdf": "s40537-019-0197-0.pdf", "page": 3, "claim": "Data augmentation addresses overfitting at the root", "quote": "Data Augmentation approaches overfitting from the root of the problem"},
+    {"id": "xin-tailoring", "pdf": "../section_3/electronics-13-00747.pdf", "page": 1, "claim": "Augmentation effect depends on dataset and actions", "quote": "tailoring augmentation strategies to specific dataset characteristics and actions"},
+    {"id": "xin-temporal", "pdf": "../section_3/electronics-13-00747.pdf", "page": 1, "claim": "Impact of temporal augmentation on skeleton datasets", "quote": "the impact of temporal augmentation on model performance on the skeleton datasets"},
+    {"id": "bai-simple", "pdf": "../section_4/1803.01271v2.pdf", "page": 1, "claim": "Simple convolutional architecture outperforms LSTMs", "quote": "a simple convolutional architecture outperforms canonical recurrent networks such as LSTMs"},
+    {"id": "bai-natural", "pdf": "../section_4/1803.01271v2.pdf", "page": 1, "claim": "Convolutional networks as starting point for sequence modeling", "quote": "convolutional networks should be regarded as a natural starting point for sequence modeling tasks"}
+  ]
+}

@@ -1,0 +1,40 @@
+project:
+  name: "table_tennis_tcn"
+  seed: 42
+
+paths:
+  annotations: "data/metadata/annotations_1080p60.csv"
+  splits: "data/metadata/splits_1080p60/A_fold0.json"  # per-fold runs override via --splits
+  output_dir: "results/run_1080p60/tcn"
+  checkpoint_dir: "results/run_1080p60/tcn/checkpoints"
+
+sequence:
+  t_max: 64
+  input_channels: 10
+  min_confidence: 0.5
+  target_fps: null  # null keeps the native rate
+  max_gap_ms: null  # null keeps forward-fill; set to enable gap-limited interpolation
+  forward_fill_missing: false  # forward-fill before resampling instead of masking any missing angle
+
+model:
+  input_channels: 10
+  n_classes: 4
+  channels: 32
+  num_blocks: 4
+  kernel_size: 3
+  dropout: 0.1
+
+training:
+  batch_size: 8
+  learning_rate: 0.001
+  weight_decay: 1.0e-4
+  epochs: 30
+  patience: 5
+  device: "cpu"
+  early_stopping: true
+
+logging:
+  log_every_n_steps: 10
+
+augmentation:
+  enabled: false

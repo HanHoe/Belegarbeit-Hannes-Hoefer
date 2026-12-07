@@ -1,0 +1,89 @@
+{
+  "model": "tcn",
+  "checkpoint": "results/tcn_variants/v2c_30hz_forwardfill/B/fold4/tcn/checkpoints/refit_tcn.pt",
+  "eval_set": "data\\metadata\\splits_1080p60\\eval_sets\\U.json",
+  "n_holdout_clips": 106,
+  "classes_covered": [
+    "bh_konter",
+    "bh_topspin",
+    "vh_counter",
+    "vh_topspin"
+  ],
+  "classes_missing": [],
+  "metrics": {
+    "labels": [
+      "bh_konter",
+      "bh_topspin",
+      "vh_counter",
+      "vh_topspin"
+    ],
+    "accuracy": 0.6320754716981132,
+    "macro_f1": 0.5213949631686529,
+    "per_class": {
+      "bh_konter": {
+        "precision": 0.7142857142857143,
+        "recall": 0.45454545454545453,
+        "f1": 0.5555555555555556
+      },
+      "bh_topspin": {
+        "precision": 0.4642857142857143,
+        "recall": 0.8666666666666667,
+        "f1": 0.6046511627906976
+      },
+      "vh_counter": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "vh_topspin": {
+        "precision": 0.96875,
+        "recall": 0.8857142857142857,
+        "f1": 0.9253731343283582
+      }
+    },
+    "per_class_precision": {
+      "bh_konter": 0.7142857142857143,
+      "bh_topspin": 0.4642857142857143,
+      "vh_counter": 0.0,
+      "vh_topspin": 0.96875
+    },
+    "per_class_recall": {
+      "bh_konter": 0.45454545454545453,
+      "bh_topspin": 0.8666666666666667,
+      "vh_counter": 0.0,
+      "vh_topspin": 0.8857142857142857
+    },
+    "per_class_f1": {
+      "bh_konter": 0.5555555555555556,
+      "bh_topspin": 0.6046511627906976,
+      "vh_counter": 0.0,
+      "vh_topspin": 0.9253731343283582
+    },
+    "confusion_matrix": [
+      [
+        10,
+        11,
+        0,
+        1
+      ],
+      [
+        0,
+        26,
+        4,
+        0
+      ],
+      [
+        4,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        31
+      ]
+    ]
+  }
+}

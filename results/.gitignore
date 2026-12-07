@@ -1,0 +1,7 @@
+# Ignoriere alle Dateien und Ordner innerhalb von 'results', 
+# aber tracke diese .gitignore-Datei selbst.
+
+/epic5_dependency_check
+/epic5_real_run
+/epic5_real_run_20260720
+/epic5_real_run_vh_topspin

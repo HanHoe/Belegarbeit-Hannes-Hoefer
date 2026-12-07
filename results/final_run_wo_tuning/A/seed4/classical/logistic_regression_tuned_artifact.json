@@ -1,0 +1,930 @@
+{
+  "active_labels": [
+    "vh_counter",
+    "bh_konter",
+    "vh_topspin",
+    "bh_topspin"
+  ],
+  "best_params": {
+    "logistic_regression__C": 10.0
+  },
+  "candidate_scores": [
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        0.9285714285714286,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.957202013672602,
+      "params": {
+        "logistic_regression__C": 0.1
+      },
+      "rank": 3,
+      "std_macro_f1": 0.02656633335005611
+    },
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        0.9641025641025642,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.9643082407788292,
+      "params": {
+        "logistic_regression__C": 1.0
+      },
+      "rank": 2,
+      "std_macro_f1": 0.0223797462581954
+    },
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        1.0,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.9714877279583163,
+      "params": {
+        "logistic_regression__C": 10.0
+      },
+      "rank": 1,
+      "std_macro_f1": 0.02653450359630205
+    }
+  ],
+  "config_snapshot": {
+    "data": {
+      "clip_sources": {
+        "data/processed/clips/angle_1/BH_counter/BH_side": "bh_konter",
+        "data/processed/clips/angle_1/BH_counter/VH_side": "bh_konter",
+        "data/processed/clips/angle_1/BH_topspin/BH_side": "bh_topspin",
+        "data/processed/clips/angle_1/BH_topspin/VH_side": "bh_topspin",
+        "data/processed/clips/angle_1/VH_counter/BH_side": "vh_counter",
+        "data/processed/clips/angle_1/VH_counter/VH_side": "vh_counter",
+        "data/processed/clips/angle_1/VH_topspin/BH_side": "vh_topspin",
+        "data/processed/clips/angle_1/VH_topspin/VH_side": "vh_topspin",
+        "data/processed/clips/angle_2/BH_counter/BH_side": "bh_konter",
+        "data/processed/clips/angle_2/BH_counter/VH_side": "bh_konter",
+        "data/processed/clips/angle_2/BH_topspin/BH_side": "bh_topspin",
+        "data/processed/clips/angle_2/BH_topspin/VH_side": "bh_topspin",
+        "data/processed/clips/angle_2/VH_counter/BH_side": "vh_counter",
+        "data/processed/clips/angle_2/VH_counter/VH_side": "vh_counter",
+        "data/processed/clips/angle_2/VH_topspin/BH_side": "vh_topspin",
+        "data/processed/clips/angle_2/VH_topspin/VH_side": "vh_topspin",
+        "data/processed/clips/unknown_player/BH_counter": "bh_konter",
+        "data/processed/clips/unknown_player/BH_topspin": "bh_topspin",
+        "data/processed/clips/unknown_player/VH_counter": "vh_counter",
+        "data/processed/clips/unknown_player/VH_topspin": "vh_topspin"
+      },
+      "frame_extraction": {
+        "method": "all",
+        "sample_rate": 1
+      },
+      "min_clips_per_class": 50,
+      "split": {
+        "random_state": 42,
+        "stratified": true,
+        "test": 0.15,
+        "train": 0.7,
+        "validation": 0.15
+      },
+      "stroke_types": [
+        "vh_counter",
+        "bh_konter",
+        "vh_topspin",
+        "bh_topspin"
+      ],
+      "video": {
+        "codec": "mp4v",
+        "target_fps": 30,
+        "target_height": 480,
+        "target_width": 640
+      }
+    },
+    "evaluation": {
+      "cross_validation": {
+        "enabled": true,
+        "n_splits": 5,
+        "strategy": "stratified"
+      },
+      "metrics": [
+        "accuracy",
+        "precision_weighted",
+        "recall_weighted",
+        "f1_weighted",
+        "confusion_matrix",
+        "roc_auc_weighted",
+        "per_class_metrics"
+      ],
+      "visualization": {
+        "confusion_matrix": true,
+        "feature_importance": true,
+        "precision_recall_curves": true,
+        "roc_curves": true
+      }
+    },
+    "experiments": {
+      "log_directory": "results/experiments",
+      "save_artifacts": true,
+      "timestamp_experiments": true,
+      "track_results": true
+    },
+    "explainability": {
+      "feature_importance": {
+        "compute_drop": true,
+        "compute_permutation": true,
+        "n_repeats": 10
+      },
+      "methods": [
+        "feature_importance_permutation",
+        "feature_importance_drop",
+        "shap_values"
+      ],
+      "shap": {
+        "explainer_type": "tree",
+        "num_samples": 100
+      },
+      "visualization": {
+        "generate_force_plots": true,
+        "generate_summary_plot": true,
+        "generate_waterfall": true,
+        "top_n_features": 15
+      }
+    },
+    "feature_engineering": {
+      "aggregation": {
+        "methods": [
+          "mean",
+          "std",
+          "min",
+          "max",
+          "slope"
+        ]
+      },
+      "angles": {
+        "left_elbow": true,
+        "left_shoulder": true,
+        "right_elbow": true,
+        "right_hip": true,
+        "right_knee": true,
+        "right_shoulder": true,
+        "torso_tilt": true
+      },
+      "features": {
+        "angles": true,
+        "body_rotation": true,
+        "trajectories": true,
+        "velocities": true
+      },
+      "model_input": {
+        "active_feature_set": "angles",
+        "deferred_feature_sets": [
+          {
+            "expected_feature_count": 140,
+            "name": "angles_velocity_trajectory",
+            "rationale": "Evaluate after the 45-feature baseline is reproducible."
+          }
+        ],
+        "expected_feature_count": 45,
+        "rationale": "Simple, interpretable baseline before higher-dimensional feature sets."
+      },
+      "normalization": {
+        "fit_on_train": true,
+        "method": "standardscaler",
+        "save_scaler": "models/feature_scaler.pkl"
+      },
+      "trajectories": {
+        "hand_distance": true,
+        "wrist_acceleration": true,
+        "wrist_displacement": true
+      },
+      "velocities": {
+        "angular_acceleration": true,
+        "angular_velocity": true,
+        "linear_velocity": true
+      },
+      "window_size": 15
+    },
+    "logging": {
+      "console": true,
+      "file": "logs/pipeline.log",
+      "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+      "level": "INFO"
+    },
+    "models": {
+      "baselines": [
+        "logistic_regression",
+        "random_forest",
+        "svm"
+      ],
+      "logistic_regression": {
+        "C": [
+          0.001,
+          0.01,
+          0.1,
+          1,
+          10
+        ],
+        "max_iter": 1000,
+        "penalty": "l2",
+        "solver": "lbfgs"
+      },
+      "random_forest": {
+        "max_depth": [
+          5,
+          10,
+          15,
+          20,
+          "None"
+        ],
+        "min_samples_leaf": [
+          1,
+          2
+        ],
+        "min_samples_split": [
+          2,
+          5
+        ],
+        "n_estimators": [
+          100,
+          200,
+          300
+        ],
+        "n_jobs": -1,
+        "random_state": 42
+      },
+      "svm": {
+        "C": [
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "gamma": [
+          "scale",
+          "auto",
+          0.001,
+          0.01
+        ],
+        "kernel": "rbf",
+        "random_state": 42
+      },
+      "training": {
+        "random_state": 42,
+        "test_size": 0.15,
+        "val_size": 0.15
+      },
+      "tuning": {
+        "cv_folds": 5,
+        "cv_strategy": "stratified",
+        "method": "gridsearch",
+        "n_jobs": -1,
+        "scoring": "f1_weighted",
+        "verbose": 1
+      }
+    },
+    "paths": {
+      "data": {
+        "metadata": "data/metadata",
+        "poses": "data/poses",
+        "processed": "data/processed",
+        "raw_videos": "data/videos"
+      },
+      "notebooks": "notebooks",
+      "outputs": {
+        "explainability": "results/explainability",
+        "metrics": "results/metrics",
+        "models": "models",
+        "reports": "results/reports",
+        "results": "results",
+        "visualizations": "results/visualizations"
+      },
+      "tests": "tests"
+    },
+    "pose_estimation": {
+      "mediapipe": {
+        "min_detection_confidence": 0.5,
+        "min_tracking_confidence": 0.5,
+        "model_complexity": 1,
+        "smooth_landmarks": true,
+        "static_image_mode": false
+      },
+      "model": "mediapipe",
+      "validation": {
+        "confidence_threshold": 0.5,
+        "interpolate_missing": true,
+        "max_gap_interpolate": 3,
+        "quality_threshold": 0.7,
+        "smoothing_window": 5,
+        "temporal_smoothing": true
+      }
+    },
+    "project": {
+      "author": "Research Team",
+      "created": "2026-03-11",
+      "description": "Computer Vision & ML for automatic stroke type classification",
+      "name": "Table Tennis Stroke Classification",
+      "version": "1.0.0"
+    },
+    "system": {
+      "batch_size": 32,
+      "device": "cpu",
+      "num_workers": 4,
+      "random_seed": 42,
+      "verbose": true
+    },
+    "visualization": {
+      "colors": {
+        "backhand_topspin": "#4ECDC4",
+        "block": "#45B7D1",
+        "forehand_topspin": "#FF6B6B",
+        "push": "#FFA07A",
+        "smash": "#FFD93D"
+      },
+      "matplotlib": {
+        "dpi": 100,
+        "figsize": [
+          12,
+          8
+        ],
+        "style": "seaborn-v0_8-darkgrid"
+      },
+      "pose_viz": {
+        "confidence_threshold": 0.5,
+        "connection_width": 2,
+        "joint_radius": 5,
+        "skeleton_color": [
+          0,
+          255,
+          0
+        ]
+      }
+    }
+  },
+  "cv_folds": 5,
+  "cv_mean_macro_f1": 0.9714877279583163,
+  "cv_results": [
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        0.9285714285714286,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.957202013672602,
+      "params": {
+        "logistic_regression__C": 0.1
+      },
+      "rank": 3,
+      "std_macro_f1": 0.02656633335005611
+    },
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        0.9641025641025642,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.9643082407788292,
+      "params": {
+        "logistic_regression__C": 1.0
+      },
+      "rank": 2,
+      "std_macro_f1": 0.0223797462581954
+    },
+    {
+      "fold_scores": [
+        1.0,
+        0.9641025641025642,
+        1.0,
+        0.9641025641025642,
+        0.9292335115864527
+      ],
+      "mean_macro_f1": 0.9714877279583163,
+      "params": {
+        "logistic_regression__C": 10.0
+      },
+      "rank": 1,
+      "std_macro_f1": 0.02653450359630205
+    }
+  ],
+  "cv_scores": [
+    1.0,
+    0.9641025641025642,
+    1.0,
+    0.9641025641025642,
+    0.9292335115864527
+  ],
+  "cv_shuffle": true,
+  "cv_std_macro_f1": 0.02653450359630205,
+  "cv_strategy": "stratified",
+  "feature_names": [
+    "left_elbow_mean",
+    "left_elbow_std",
+    "left_elbow_min",
+    "left_elbow_max",
+    "left_elbow_slope",
+    "right_elbow_mean",
+    "right_elbow_std",
+    "right_elbow_min",
+    "right_elbow_max",
+    "right_elbow_slope",
+    "left_knee_mean",
+    "left_knee_std",
+    "left_knee_min",
+    "left_knee_max",
+    "left_knee_slope",
+    "right_knee_mean",
+    "right_knee_std",
+    "right_knee_min",
+    "right_knee_max",
+    "right_knee_slope",
+    "left_shoulder_mean",
+    "left_shoulder_std",
+    "left_shoulder_min",
+    "left_shoulder_max",
+    "left_shoulder_slope",
+    "right_shoulder_mean",
+    "right_shoulder_std",
+    "right_shoulder_min",
+    "right_shoulder_max",
+    "right_shoulder_slope",
+    "left_hip_mean",
+    "left_hip_std",
+    "left_hip_min",
+    "left_hip_max",
+    "left_hip_slope",
+    "right_hip_mean",
+    "right_hip_std",
+    "right_hip_min",
+    "right_hip_max",
+    "right_hip_slope",
+    "torso_tilt_mean",
+    "torso_tilt_std",
+    "torso_tilt_min",
+    "torso_tilt_max",
+    "torso_tilt_slope"
+  ],
+  "fold_scores": [
+    1.0,
+    0.9641025641025642,
+    1.0,
+    0.9641025641025642,
+    0.9292335115864527
+  ],
+  "mean_cv_macro_f1": 0.9714877279583163,
+  "model": "logistic_regression",
+  "ordered_feature_names": [
+    "left_elbow_mean",
+    "left_elbow_std",
+    "left_elbow_min",
+    "left_elbow_max",
+    "left_elbow_slope",
+    "right_elbow_mean",
+    "right_elbow_std",
+    "right_elbow_min",
+    "right_elbow_max",
+    "right_elbow_slope",
+    "left_knee_mean",
+    "left_knee_std",
+    "left_knee_min",
+    "left_knee_max",
+    "left_knee_slope",
+    "right_knee_mean",
+    "right_knee_std",
+    "right_knee_min",
+    "right_knee_max",
+    "right_knee_slope",
+    "left_shoulder_mean",
+    "left_shoulder_std",
+    "left_shoulder_min",
+    "left_shoulder_max",
+    "left_shoulder_slope",
+    "right_shoulder_mean",
+    "right_shoulder_std",
+    "right_shoulder_min",
+    "right_shoulder_max",
+    "right_shoulder_slope",
+    "left_hip_mean",
+    "left_hip_std",
+    "left_hip_min",
+    "left_hip_max",
+    "left_hip_slope",
+    "right_hip_mean",
+    "right_hip_std",
+    "right_hip_min",
+    "right_hip_max",
+    "right_hip_slope",
+    "torso_tilt_mean",
+    "torso_tilt_std",
+    "torso_tilt_min",
+    "torso_tilt_max",
+    "torso_tilt_slope"
+  ],
+  "per_fold_scores": [
+    1.0,
+    0.9641025641025642,
+    1.0,
+    0.9641025641025642,
+    0.9292335115864527
+  ],
+  "pipeline_steps": [
+    "imputer",
+    "scaler",
+    "logistic_regression"
+  ],
+  "random_state": 42,
+  "scoring": "f1_macro",
+  "selected_hyperparameters": {
+    "C": 10.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "split_ids": {
+    "test": [
+      "bh_konter_bh_046",
+      "bh_konter_bh_048",
+      "bh_konter_bh_050",
+      "bh_konter_bh_052",
+      "bh_konter_bh_054",
+      "bh_konter_bh_056",
+      "bh_konter_vh_117",
+      "bh_konter_vh_119",
+      "bh_konter_vh_121",
+      "bh_konter_vh_123",
+      "bh_topspin_bh_196",
+      "bh_topspin_bh_198",
+      "bh_topspin_bh_200",
+      "bh_topspin_vh_237",
+      "bh_topspin_vh_240",
+      "bh_topspin_vh_242",
+      "bh_topspin_vh_243",
+      "vh_counter_bh_110",
+      "vh_counter_bh_112",
+      "vh_counter_vh_060",
+      "vh_counter_vh_062",
+      "vh_counter_vh_064",
+      "vh_counter_vh_066",
+      "vh_counter_vh_068",
+      "vh_topspin_bh_105",
+      "vh_topspin_bh_107",
+      "vh_topspin_bh_109",
+      "vh_topspin_bh_111",
+      "vh_topspin_vh_042",
+      "vh_topspin_vh_044",
+      "vh_topspin_vh_046",
+      "vh_topspin_vh_048"
+    ],
+    "train": [
+      "bh_konter_bh_003",
+      "bh_konter_bh_005",
+      "bh_konter_bh_007",
+      "bh_konter_bh_009",
+      "bh_konter_bh_011",
+      "bh_konter_bh_013",
+      "bh_konter_bh_015",
+      "bh_konter_bh_017",
+      "bh_konter_bh_019",
+      "bh_konter_bh_021",
+      "bh_konter_bh_023",
+      "bh_konter_bh_025",
+      "bh_konter_bh_027",
+      "bh_konter_bh_029",
+      "bh_konter_bh_031",
+      "bh_konter_bh_033",
+      "bh_konter_bh_035",
+      "bh_konter_bh_058",
+      "bh_konter_bh_060",
+      "bh_konter_bh_062",
+      "bh_konter_bh_064",
+      "bh_konter_bh_066",
+      "bh_konter_bh_068",
+      "bh_konter_bh_070",
+      "bh_konter_bh_072",
+      "bh_konter_vh_080",
+      "bh_konter_vh_082",
+      "bh_konter_vh_084",
+      "bh_konter_vh_086",
+      "bh_konter_vh_088",
+      "bh_konter_vh_090",
+      "bh_konter_vh_092",
+      "bh_konter_vh_094",
+      "bh_konter_vh_096",
+      "bh_konter_vh_098",
+      "bh_konter_vh_100",
+      "bh_konter_vh_102",
+      "bh_konter_vh_104",
+      "bh_konter_vh_106",
+      "bh_konter_vh_125",
+      "bh_konter_vh_127",
+      "bh_konter_vh_129",
+      "bh_konter_vh_131",
+      "bh_konter_vh_133",
+      "bh_konter_vh_135",
+      "bh_topspin_bh_145",
+      "bh_topspin_bh_147",
+      "bh_topspin_bh_149",
+      "bh_topspin_bh_151",
+      "bh_topspin_bh_153",
+      "bh_topspin_bh_159",
+      "bh_topspin_bh_161",
+      "bh_topspin_bh_171",
+      "bh_topspin_bh_173",
+      "bh_topspin_bh_187",
+      "bh_topspin_bh_202",
+      "bh_topspin_bh_204",
+      "bh_topspin_bh_206",
+      "bh_topspin_bh_208",
+      "bh_topspin_vh_215",
+      "bh_topspin_vh_217",
+      "bh_topspin_vh_218",
+      "bh_topspin_vh_219",
+      "bh_topspin_vh_221",
+      "bh_topspin_vh_223",
+      "bh_topspin_vh_225",
+      "bh_topspin_vh_227",
+      "bh_topspin_vh_228",
+      "bh_topspin_vh_229",
+      "bh_topspin_vh_248",
+      "bh_topspin_vh_250",
+      "bh_topspin_vh_256",
+      "bh_topspin_vh_262",
+      "bh_topspin_vh_267",
+      "vh_counter_bh_086",
+      "vh_counter_bh_088",
+      "vh_counter_bh_090",
+      "vh_counter_bh_092",
+      "vh_counter_bh_094",
+      "vh_counter_bh_096",
+      "vh_counter_bh_098",
+      "vh_counter_bh_100",
+      "vh_counter_bh_102",
+      "vh_counter_bh_114",
+      "vh_counter_bh_116",
+      "vh_counter_bh_118",
+      "vh_counter_bh_120",
+      "vh_counter_vh_017",
+      "vh_counter_vh_019",
+      "vh_counter_vh_021",
+      "vh_counter_vh_023",
+      "vh_counter_vh_025",
+      "vh_counter_vh_027",
+      "vh_counter_vh_029",
+      "vh_counter_vh_031",
+      "vh_counter_vh_033",
+      "vh_counter_vh_035",
+      "vh_counter_vh_039",
+      "vh_counter_vh_042",
+      "vh_counter_vh_044",
+      "vh_counter_vh_046",
+      "vh_counter_vh_048",
+      "vh_counter_vh_070",
+      "vh_counter_vh_072",
+      "vh_counter_vh_074",
+      "vh_counter_vh_076",
+      "vh_counter_vh_078",
+      "vh_counter_vh_080",
+      "vh_counter_vh_082",
+      "vh_topspin_bh_072",
+      "vh_topspin_bh_074",
+      "vh_topspin_bh_076",
+      "vh_topspin_bh_078",
+      "vh_topspin_bh_080",
+      "vh_topspin_bh_083",
+      "vh_topspin_bh_085",
+      "vh_topspin_bh_087",
+      "vh_topspin_bh_089",
+      "vh_topspin_bh_091",
+      "vh_topspin_bh_093",
+      "vh_topspin_bh_117",
+      "vh_topspin_bh_119",
+      "vh_topspin_bh_121",
+      "vh_topspin_bh_124",
+      "vh_topspin_bh_126",
+      "vh_topspin_vh_004",
+      "vh_topspin_vh_006",
+      "vh_topspin_vh_008",
+      "vh_topspin_vh_010",
+      "vh_topspin_vh_012",
+      "vh_topspin_vh_014",
+      "vh_topspin_vh_016",
+      "vh_topspin_vh_018",
+      "vh_topspin_vh_020",
+      "vh_topspin_vh_022",
+      "vh_topspin_vh_025",
+      "vh_topspin_vh_027",
+      "vh_topspin_vh_030",
+      "vh_topspin_vh_032",
+      "vh_topspin_vh_050",
+      "vh_topspin_vh_052",
+      "vh_topspin_vh_054",
+      "vh_topspin_vh_059",
+      "vh_topspin_vh_061",
+      "vh_topspin_vh_063"
+    ],
+    "val": [
+      "bh_konter_bh_037",
+      "bh_konter_bh_038",
+      "bh_konter_bh_040",
+      "bh_konter_bh_042",
+      "bh_konter_bh_044",
+      "bh_konter_vh_108",
+      "bh_konter_vh_111",
+      "bh_konter_vh_113",
+      "bh_konter_vh_115",
+      "bh_topspin_bh_189",
+      "bh_topspin_bh_191",
+      "bh_topspin_bh_193",
+      "bh_topspin_vh_231",
+      "bh_topspin_vh_233",
+      "bh_topspin_vh_235",
+      "vh_counter_bh_104",
+      "vh_counter_bh_106",
+      "vh_counter_bh_108",
+      "vh_counter_vh_050",
+      "vh_counter_vh_052",
+      "vh_counter_vh_054",
+      "vh_counter_vh_056",
+      "vh_counter_vh_058",
+      "vh_topspin_bh_095",
+      "vh_topspin_bh_100",
+      "vh_topspin_bh_102",
+      "vh_topspin_vh_034",
+      "vh_topspin_vh_036",
+      "vh_topspin_vh_038",
+      "vh_topspin_vh_040"
+    ]
+  },
+  "train_accuracy": 1.0,
+  "train_metrics": {
+    "accuracy": 1.0,
+    "confusion_matrix": [
+      [
+        35,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        36,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        29
+      ]
+    ],
+    "labels": [
+      "vh_counter",
+      "bh_konter",
+      "vh_topspin",
+      "bh_topspin"
+    ],
+    "macro_f1": 1.0,
+    "per_class": {
+      "bh_konter": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "bh_topspin": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "vh_counter": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "vh_topspin": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "per_class_f1": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_precision": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_recall": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    }
+  },
+  "validation_accuracy": 0.9666666666666667,
+  "validation_f1": 0.9660633484162897,
+  "validation_macro_f1": 0.9660633484162897,
+  "validation_metrics": {
+    "accuracy": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "labels": [
+      "vh_counter",
+      "bh_konter",
+      "vh_topspin",
+      "bh_topspin"
+    ],
+    "macro_f1": 0.9660633484162897,
+    "per_class": {
+      "bh_konter": {
+        "f1": 0.9411764705882353,
+        "precision": 1.0,
+        "recall": 0.8888888888888888
+      },
+      "bh_topspin": {
+        "f1": 0.9230769230769231,
+        "precision": 0.8571428571428571,
+        "recall": 1.0
+      },
+      "vh_counter": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "vh_topspin": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "per_class_f1": {
+      "bh_konter": 0.9411764705882353,
+      "bh_topspin": 0.9230769230769231,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_precision": {
+      "bh_konter": 1.0,
+      "bh_topspin": 0.8571428571428571,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_recall": {
+      "bh_konter": 0.8888888888888888,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    }
+  }
+}

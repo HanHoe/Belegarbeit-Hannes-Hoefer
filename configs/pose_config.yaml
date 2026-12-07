@@ -1,0 +1,79 @@
+# Pose Estimation Configuration
+# Settings for pose estimation backends and models
+
+# Pose estimation backend configuration
+pose_backend:
+  # Type of backend: 'mmpose', 'mediapipe', or 'yolov8'
+  type: mmpose
+  
+  # Model selection
+  # Supported models for mmpose: 'hrnet', 'resnet', 'mobilenet', 'wholebody'
+  # Supported model for mediapipe: 'pose_landmarker_lite.task' (or any mediapipe model path)
+  # Supported models for yolov8: 'yolov8n-pose', 'yolov8l-pose'
+  model: wholebody
+  
+  # Device for inference: 'cpu' or 'cuda'
+  # Use 'cuda' if NVIDIA GPU available for faster inference
+  # Automatic fallback to 'cpu' if CUDA not available
+  device: cpu
+  
+  # Model checkpoint - set to null for auto-download
+  # Can be:
+  #   - null: Let MMPose auto-download from model zoo
+  #   - 'model_name': Reference from model zoo (e.g., 'hrnet_w48')
+  #   - 'path/to/checkpoint.pth': Local checkpoint file
+  checkpoint: null
+  
+  # Optional: custom config file path
+  # If not specified, uses default MMPose config for selected model
+  config_path: null
+
+# Inference settings
+inference:
+  # Confidence threshold for filtering keypoints
+  # Keypoints with confidence < this value are considered unreliable
+  # Range: [0.0, 1.0] where 1.0 means only very confident predictions
+  confidence_threshold: 0.3
+  
+  # Whether to normalize keypoints to [0, 1] range
+  # If true: coordinates are relative to frame size
+  # If false: coordinates are in pixel space
+  normalize_keypoints: false
+
+# MMPose-specific settings
+mmpose:
+  # Whether to use pre-calculated model configs
+  # If true, uses MMPose provided configs
+  # If false, requires custom config_path
+  use_default_configs: true
+  
+  # Whether to enable model inference caching
+  # Useful for video processing with repeated frames
+  cache_enabled: false
+  
+  # Maximum number of cached inference results
+  max_cache_size: 100
+  
+  # Keypoint format: 'coco' (17 keypoints), 'body25' (25 keypoints),
+  # 'coco-wholebody' (133 keypoints: body + hands + face)
+  # COCO format: nose, eyes, ears, shoulders, elbows, wrists, hips, knees, ankles
+  # COCO-WholeBody: same 17 body KPs + 6 feet + 68 face + 21 left hand + 21 right hand
+  keypoint_format: coco
+
+# Visualization settings (for debug/demo purposes)
+visualization:
+  # Whether to draw keypoints on output frames
+  draw_keypoints: true
+  
+  # Keypoint circle radius in pixels
+  keypoint_radius: 5
+  
+  # Whether to draw skeleton connections between keypoints
+  draw_skeleton: true
+  
+  # Skeleton line thickness in pixels
+  skeleton_line_width: 2
+  
+  # Confidence threshold for visualizing keypoints
+  # Only keypoints above this confidence are drawn
+  visualization_confidence_threshold: 0.3

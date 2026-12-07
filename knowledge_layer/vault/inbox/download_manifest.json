@@ -1,0 +1,174 @@
+{
+  "created_at": "2026-09-18T11:19:41.589701+00:00",
+  "max_pdf_bytes": 52428800,
+  "downloads": [
+    {
+      "title": "Table Tennis Tutor: Forehand Strokes Classification Based on Multimodal Data and Neural Networks",
+      "doi": "10.3390/s21093121",
+      "provider": "semantic_scholar",
+      "source_url": "https://www.mdpi.com/1424-8220/21/9/3121/pdf",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "title": "Spatiotemporal Based Table Tennis Stroke-Type Assessment",
+      "doi": "10.1007/s11760-021-01893-7",
+      "provider": "crossref",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s11760-021-01893-7.pdf",
+      "status": "failed",
+      "error": "Expected application/pdf, received text/html."
+    },
+    {
+      "title": "Biomechanics of Table Tennis: A Systematic Scoping Review of Playing Levels and Maneuvers",
+      "doi": "10.3390/app10155203",
+      "provider": "semantic_scholar",
+      "source_url": "https://www.mdpi.com/2076-3417/10/15/5203/pdf?version=1595996175",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "title": "Using Wearable Inertial Sensors to Estimate Kinematic Parameters and Variability in the Table Tennis Topspin Forehand Stroke",
+      "doi": "10.1155/2020/8413948",
+      "provider": "crossref",
+      "source_url": "http://downloads.hindawi.com/journals/abb/2020/8413948.pdf",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "title": "A Comparative Biomechanical Analysis of the Performance Level on Chasse Step in Table Tennis",
+      "doi": "10.1177/1747954119843651",
+      "provider": "crossref",
+      "source_url": "https://journals.sagepub.com/doi/pdf/10.1177/1747954119843651",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "title": "Principles Derived from the Study of Simple Skills Do Not Generalize to Complex Skill Learning",
+      "doi": "10.3758/bf03196276",
+      "provider": "crossref",
+      "source_url": "http://link.springer.com/content/pdf/10.3758/BF03196276.pdf",
+      "status": "failed",
+      "error": "Expected application/pdf, received text/html."
+    },
+    {
+      "title": "Optimizing Performance Through Intrinsic Motivation and Attention for Learning: The OPTIMAL Theory of Motor Learning",
+      "doi": "10.3758/s13423-015-0999-9",
+      "provider": "crossref",
+      "source_url": "http://link.springer.com/content/pdf/10.3758/s13423-015-0999-9.pdf",
+      "status": "failed",
+      "error": "Expected application/pdf, received text/html."
+    },
+    {
+      "title": "Augmented Visual, Auditory, Haptic, and Multimodal Feedback in Motor Learning: A Review",
+      "doi": "10.3758/s13423-012-0333-8",
+      "provider": "crossref",
+      "source_url": "http://link.springer.com/content/pdf/10.3758/s13423-012-0333-8.pdf",
+      "status": "failed",
+      "error": "Expected application/pdf, received text/html."
+    },
+    {
+      "title": "Deep Learning-based Human Pose Estimation: A Survey",
+      "doi": "10.1145/3603618",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Two-Dimensional Video-Based Analysis of Human Gait Using Pose Estimation",
+      "doi": "10.1371/journal.pcbi.1008935",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Applications of Pose Estimation in Human Health and Performance Across the Lifespan",
+      "doi": "10.3390/s21217315",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "AI Coach: Deep Human Pose Estimation and Analysis for Personalized Athletic Training Assistance",
+      "doi": "10.1145/3343031.3350910",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Table Tennis Stroke Recognition Using Two-Dimensional Human Pose Estimation",
+      "doi": "10.1109/cvprw53098.2021.00515",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Fine-Grained Action Detection and Classification from Videos with Spatio-Temporal Convolutional Neural Networks: Application to Table Tennis",
+      "doi": "10.70675/7375e560zacacz497fz9547z463f0ecf46f1",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Stroke Classification in Table Tennis as a Multi-Label Classification Task with Two Labels Per Stroke",
+      "doi": "10.3390/s25030834",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Player Performance Analysis in Table Tennis Through Human Action Recognition",
+      "doi": "10.3390/computers13120332",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "The Kinematics of Table Tennis Racquet: Differences Between Topspin Strokes",
+      "doi": "10.23736/s0022-4707.16.06104-1",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Physiology, Biomechanics and Injuries in Table Tennis: A Systematic Review",
+      "doi": "10.1016/j.scispo.2020.04.007",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Human Pose Estimation Through a Novel Multi-View Scheme",
+      "doi": "10.5220/0010899900003124",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Lightweight Multi-View 3D Pose Estimation Through Camera-Disentangled Representation",
+      "doi": "10.1109/cvpr42600.2020.00608",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    },
+    {
+      "title": "Flexible Distributed System for Multi-Camera 3D Human Pose Estimation",
+      "doi": "10.5220/0014344100004067",
+      "provider": "source-file",
+      "source_url": null,
+      "status": "skipped",
+      "error": "No direct PDF URL supplied by provider."
+    }
+  ]
+}

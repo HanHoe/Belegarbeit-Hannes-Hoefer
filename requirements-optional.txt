@@ -1,0 +1,13 @@
+# Not needed to reproduce the paper results.
+
+# Alternative pose estimators (src/pose_estimation/yolo_impl.py, mmpose_impl.py)
+ultralytics==8.4.121
+mmengine==0.10.7
+mmdet==3.2.0
+mmpose==1.3.2
+
+# Explainability (src/evaluation/shap_explainer.py)
+shap==0.52.0
+
+# Notebooks
+jupyter==1.1.1

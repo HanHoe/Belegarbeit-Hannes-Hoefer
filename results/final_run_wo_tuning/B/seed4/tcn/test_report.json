@@ -1,0 +1,225 @@
+{
+  "labels": [
+    "bh_konter",
+    "bh_topspin",
+    "vh_counter",
+    "vh_topspin"
+  ],
+  "seed": 4,
+  "best_val_macro_f1": 0.9365702608586859,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 7.8325489968866915,
+      "val_accuracy": 0.3968253968253968,
+      "val_macro_f1": 0.37777777777777777
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 2.79363719675992,
+      "val_accuracy": 0.5873015873015873,
+      "val_macro_f1": 0.56751443001443
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 1.8472509005585231,
+      "val_accuracy": 0.4603174603174603,
+      "val_macro_f1": 0.46238095238095245
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 1.5907863310059986,
+      "val_accuracy": 0.3968253968253968,
+      "val_macro_f1": 0.3035628019323672
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 1.131905361607268,
+      "val_accuracy": 0.746031746031746,
+      "val_macro_f1": 0.7520690559113208
+    },
+    {
+      "epoch": 6.0,
+      "train_loss": 0.9196870649183119,
+      "val_accuracy": 0.873015873015873,
+      "val_macro_f1": 0.8698395042110281
+    },
+    {
+      "epoch": 7.0,
+      "train_loss": 0.6867695454810117,
+      "val_accuracy": 0.9047619047619048,
+      "val_macro_f1": 0.9080234468339307
+    },
+    {
+      "epoch": 8.0,
+      "train_loss": 0.6920094858552959,
+      "val_accuracy": 0.6031746031746031,
+      "val_macro_f1": 0.5532255864702673
+    },
+    {
+      "epoch": 9.0,
+      "train_loss": 0.6380829960107803,
+      "val_accuracy": 0.8412698412698413,
+      "val_macro_f1": 0.8436651583710407
+    },
+    {
+      "epoch": 10.0,
+      "train_loss": 0.7129445345820608,
+      "val_accuracy": 0.9047619047619048,
+      "val_macro_f1": 0.9081636082543523
+    },
+    {
+      "epoch": 11.0,
+      "train_loss": 0.7789582151013452,
+      "val_accuracy": 0.7619047619047619,
+      "val_macro_f1": 0.753859649122807
+    },
+    {
+      "epoch": 12.0,
+      "train_loss": 0.6814493069777617,
+      "val_accuracy": 0.9365079365079365,
+      "val_macro_f1": 0.9365702608586859
+    },
+    {
+      "epoch": 13.0,
+      "train_loss": 0.5290552208552489,
+      "val_accuracy": 0.7619047619047619,
+      "val_macro_f1": 0.7307424726779566
+    },
+    {
+      "epoch": 14.0,
+      "train_loss": 0.6079797390344981,
+      "val_accuracy": 0.8888888888888888,
+      "val_macro_f1": 0.8856635757751377
+    },
+    {
+      "epoch": 15.0,
+      "train_loss": 0.5635811158934155,
+      "val_accuracy": 0.873015873015873,
+      "val_macro_f1": 0.8656965376960642
+    },
+    {
+      "epoch": 16.0,
+      "train_loss": 0.5241032595167289,
+      "val_accuracy": 0.8095238095238095,
+      "val_macro_f1": 0.8071692535107169
+    },
+    {
+      "epoch": 17.0,
+      "train_loss": 0.46895085406061765,
+      "val_accuracy": 0.8253968253968254,
+      "val_macro_f1": 0.8249158249158249
+    }
+  ],
+  "test": {
+    "labels": [
+      "bh_konter",
+      "bh_topspin",
+      "vh_counter",
+      "vh_topspin"
+    ],
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "bh_konter": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "bh_topspin": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "vh_counter": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "vh_topspin": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "per_class_precision": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_recall": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "per_class_f1": {
+      "bh_konter": 1.0,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 1.0
+    },
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  "checkpoint": "C:\\develop\\Belegarbeit\\results\\epic11\\B\\seed4\\tcn\\checkpoints\\best_tcn.pt",
+  "test_eval_ids": [
+    "bh_konter_bh_046",
+    "bh_konter_bh_048",
+    "bh_konter_bh_050",
+    "bh_konter_bh_052",
+    "bh_konter_bh_054",
+    "bh_konter_bh_056",
+    "bh_konter_vh_117",
+    "bh_konter_vh_119",
+    "bh_konter_vh_121",
+    "bh_konter_vh_123",
+    "bh_topspin_bh_196",
+    "bh_topspin_bh_198",
+    "bh_topspin_bh_200",
+    "bh_topspin_vh_237",
+    "bh_topspin_vh_240",
+    "bh_topspin_vh_242",
+    "bh_topspin_vh_243",
+    "vh_counter_bh_110",
+    "vh_counter_bh_112",
+    "vh_counter_vh_060",
+    "vh_counter_vh_062",
+    "vh_counter_vh_064",
+    "vh_counter_vh_066",
+    "vh_counter_vh_068",
+    "vh_topspin_bh_105",
+    "vh_topspin_bh_107",
+    "vh_topspin_bh_109",
+    "vh_topspin_bh_111",
+    "vh_topspin_vh_042",
+    "vh_topspin_vh_044",
+    "vh_topspin_vh_046",
+    "vh_topspin_vh_048"
+  ]
+}

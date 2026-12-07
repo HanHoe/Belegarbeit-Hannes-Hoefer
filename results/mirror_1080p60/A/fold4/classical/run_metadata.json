@@ -1,0 +1,10 @@
+{
+  "git_commit": "2e050b156973519e54b6babbe7a97ed0513cdcef",
+  "seed": 42,
+  "split_file": "C:\\develop\\Belegarbeit\\data\\metadata\\splits_1080p60\\A_fold4.json",
+  "split_file_sha256": "037d1bd391a54d408f56a8beed456427f5939a873f82b651021ea6c12749b2e1",
+  "id_counts": {
+    "train": 169,
+    "test": 38
+  }
+}

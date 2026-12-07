@@ -1,0 +1,24 @@
+{
+  "source_dir": "knowledge_layer/vault/.raw/captured/section_3",
+  "output_dir": "knowledge_layer/vault/.raw/highlighted/section_7",
+  "anchors": [
+    {"id": "xin-tailoring", "pdf": "electronics-13-00747.pdf", "page": 1, "claim": "Effect of augmentation depends on method and dataset", "quote": "tailoring augmentation strategies to specific dataset characteristics and actions"},
+    {"id": "kul-acc", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 1, "claim": "TCN validation accuracy 99.37% on 11 strokes", "quote": "validation accuracy of 99.37%"},
+    {"id": "kul-dataset", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 1, "claim": "22111 videos", "quote": "summing up to a total of 22111 videos"},
+    {"id": "kul-split", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 5, "claim": "95%-5% training-validation split", "quote": "use a training-validation split of 95%-5% of the dataset collected"},
+    {"id": "kul-player-a", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 6, "claim": "98.72% for Player A", "quote": "The TCN model provided an overall accuracy of 98.72% considering all 11 strokes"},
+    {"id": "kul-player-b", "pdf": "10.1109_cvprw53098.2021.00515.pdf", "page": 7, "claim": "88.81% for Player B", "quote": "An overall accuracy of 88.81% accuracy was obtained from the TCN model"},
+    {"id": "veluswami-global", "pdf": "ConvLSTM_for_Table_Tennis_Stroke_Classification.pdf", "page": 3, "claim": "Highest global accuracy 81.4%", "quote": "the highest global accuracy achieved by the model was 81.4"},
+    {"id": "veluswami-generalize", "pdf": "ConvLSTM_for_Table_Tennis_Stroke_Classification.pdf", "page": 3, "claim": "Model unable to generalize", "quote": "is unable to generalize"},
+    {"id": "sato-rgb", "pdf": "Leveraging_Human_Pose_Estimation_Model_for_Stroke_Classification_in_Table_Tennis.pdf", "page": 2, "claim": "RGB used for all DNN models", "quote": "RGB is used for all of DNN models"},
+    {"id": "zahra-two-stream", "pdf": "10.48550_arxiv.2112.12073.pdf", "page": 1, "claim": "Two-stream CNN on RGB and optical flow", "quote": "two-stream Convolutional Neural Network"},
+    {"id": "zahra-86", "pdf": "10.48550_arxiv.2112.12073.pdf", "page": 2, "claim": "86.4% validation accuracy with known boundaries", "quote": "86.4% of accuracy on the validation set"},
+    {"id": "dong-9985", "pdf": "computers-13-00332.pdf", "page": 1, "claim": "Average accuracy of 99.85%", "quote": "an average accuracy of 99.85%"},
+    {"id": "dong-96", "pdf": "computers-13-00332.pdf", "page": 8, "claim": "Classification accuracy of 96%", "quote": "human action classification accuracy of 96%"},
+    {"id": "fukushima-mae", "pdf": "s12283-024-00460-w.pdf", "page": 1, "claim": "Mean absolute error used", "quote": "Mean absolute error was used"},
+    {"id": "fukushima-elbow", "pdf": "s12283-024-00460-w.pdf", "page": 1, "claim": "Errors largest for elbow angles", "quote": "Errors were generally largest for elbow joint angles"},
+    {"id": "aulton-private", "pdf": "s40798-025-00953-3.pdf", "page": 1, "claim": "Most studies relied on private datasets", "quote": "Most studies relied on private datasets for algorithm training and validation"},
+    {"id": "aulton-discussion", "pdf": "s40798-025-00953-3.pdf", "page": 27, "claim": "Small non-representative private datasets", "quote": "most studies used small, non-representative private datasets to train and validate their approaches"},
+    {"id": "badiola-data", "pdf": "sensors-21-05996-v3.pdf", "page": 1, "claim": "More data needed for good performance", "quote": "much more data is needed to be able to obtain good performance in different contexts"}
+  ]
+}

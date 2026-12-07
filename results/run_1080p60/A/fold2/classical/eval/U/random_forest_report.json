@@ -1,0 +1,89 @@
+{
+  "model": "random_forest",
+  "experiment_dir": "results/run_1080p60/A/fold2/classical",
+  "n_holdout_clips": 106,
+  "classes_covered": [
+    "bh_konter",
+    "bh_topspin",
+    "vh_counter",
+    "vh_topspin"
+  ],
+  "classes_missing": [],
+  "eval_set": "data\\metadata\\splits_1080p60\\eval_sets\\U.json",
+  "metrics": {
+    "labels": [
+      "vh_counter",
+      "bh_konter",
+      "vh_topspin",
+      "bh_topspin"
+    ],
+    "accuracy": 0.1509433962264151,
+    "macro_f1": 0.17777777777777778,
+    "per_class": {
+      "vh_counter": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "bh_konter": {
+        "precision": 0.6956521739130435,
+        "recall": 0.7272727272727273,
+        "f1": 0.7111111111111111
+      },
+      "vh_topspin": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "bh_topspin": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "per_class_precision": {
+      "vh_counter": 0.0,
+      "bh_konter": 0.6956521739130435,
+      "vh_topspin": 0.0,
+      "bh_topspin": 0.0
+    },
+    "per_class_recall": {
+      "vh_counter": 0.0,
+      "bh_konter": 0.7272727272727273,
+      "vh_topspin": 0.0,
+      "bh_topspin": 0.0
+    },
+    "per_class_f1": {
+      "vh_counter": 0.0,
+      "bh_konter": 0.7111111111111111,
+      "vh_topspin": 0.0,
+      "bh_topspin": 0.0
+    },
+    "confusion_matrix": [
+      [
+        0,
+        5,
+        0,
+        14
+      ],
+      [
+        6,
+        16,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        30
+      ],
+      [
+        30,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

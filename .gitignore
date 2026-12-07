@@ -1,0 +1,105 @@
+# ==============================================================================
+# Python
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+/.github/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/academic-source-research/
+!/.agents/skills/writer/
+# ==============================================================================
+# Virtual Environment
+# ==============================================================================
+.venv/
+.venv_311/
+.venv_312/
+venv/
+env/
+
+# ==============================================================================
+# Model Weights (large binary files — auto-downloaded at runtime)
+# Download: ultralytics auto-downloads YOLOv8, mmpose downloads via mim
+# ==============================================================================
+/models/
+*.pt
+*.pth
+*.onnx
+*.engine
+# Trained thesis artifacts stay tracked
+!results/**/*.pt
+
+# ==============================================================================
+# External Libraries (installed via requirements.txt)
+# ==============================================================================
+external/
+
+# ==============================================================================
+# Test & Build Caches
+# ==============================================================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ==============================================================================
+# Scratch / Debug Output
+# ==============================================================================
+diff_output.txt
+
+# ==============================================================================
+# Binary Documents (use text formats in the repo; originals in orga/)
+# ==============================================================================
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+
+# ==============================================================================
+# Web Frontend Runtime
+# ==============================================================================
+tmp/
+
+# ==============================================================================
+# OS & IDE
+# ==============================================================================
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+/docs/*
+!/docs/guides/
+!/docs/process/
+/docs/guides/*
+!/docs/guides/epic11-angle-comparison.md
+/knowledge_layer/claude-obsidian/
+
+# ==============================================================================
+# Logs & Generated Data Splits (regenerate via tools/build_splits.py and run scripts)
+# ==============================================================================
+*.log
+logs/
+data/metadata/splits_*/
+data/metadata/splits/
+data/metadata/splits.json
+
+# ==============================================================================
+# Pose Outputs (regenerate via src/data_preparation/extract_poses.py)
+# ==============================================================================
+data/poses*/
+# Full-text copies of third-party papers
+/knowledge_layer/vault/.raw/

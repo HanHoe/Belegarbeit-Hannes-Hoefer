@@ -1,0 +1,687 @@
+{
+  "schema": "claude-obsidian.claim-ledger.v1",
+  "generated_at": "2026-12-04T08:48:12Z",
+  "claims": {
+    "clm-intermittent-demand": {
+      "text": "Table-tennis play has an intermittent physiological profile with short intense rallies and short rests.",
+      "location": {
+        "path": "wiki/sources/Physiology-biomechanics-and-injuries-in-table-tennis.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "src-6bf044baa8d76d564572",
+          "relation": "supports",
+          "locator": "Sections 3.1-3.2"
+        }
+      ],
+      "reviewed_at": "2026-09-18",
+      "notes": "Review-level claim; exact energetic proportions vary by cited study."
+    },
+    "clm-phase-detection": {
+      "text": "Phase detection and ball-racket impact identification remain unresolved challenges in table-tennis biomechanics.",
+      "location": {
+        "path": "wiki/concepts/Table-tennis-biomechanics.md",
+        "anchor": "Working synthesis"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "src-6bf044baa8d76d564572",
+          "relation": "supports",
+          "locator": "Sections 3.5 and 4"
+        }
+      ],
+      "reviewed_at": "2026-09-18"
+    },
+    "clm-tcn-feasibility": {
+      "text": "A temporal convolutional network classified 11 table-tennis stroke classes with 99.37% validation accuracy in the reported experiment.",
+      "location": {
+        "path": "wiki/concepts/Temporal-stroke-classification.md",
+        "anchor": "Temporal stroke classification"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "src-d32638ffc45fab2cc115",
+          "relation": "supports",
+          "locator": "Abstract and Sections 4.5-6"
+        }
+      ],
+      "reviewed_at": "2026-09-18",
+      "notes": "This is an experiment-specific validation result, not a universal performance estimate."
+    },
+    "clm-subject-shift": {
+      "text": "Unseen-player performance can be materially lower than within-dataset validation for 2D pose stroke classification.",
+      "location": {
+        "path": "wiki/concepts/Temporal-stroke-classification.md",
+        "anchor": "Reusable distinction"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "src-d32638ffc45fab2cc115",
+          "relation": "supports",
+          "locator": "Section 5.2"
+        }
+      ],
+      "reviewed_at": "2026-09-18"
+    },
+    "clm-2d-validation-workflow": {
+      "text": "Synchronized comparison with a reference measurement and separate reporting of event-level and aggregate error is a useful validation workflow for 2D pose measurements.",
+      "location": {
+        "path": "wiki/concepts/2D-pose-estimation-validation.md",
+        "anchor": "2D pose estimation validation"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-6145fc661c37f7542aa0",
+          "relation": "supports",
+          "locator": "Abstract, Methods, Results, and Suggestions and limitations"
+        }
+      ],
+      "reviewed_at": "2026-09-18"
+    },
+    "clm-classifier-quality-equivalence": {
+      "text": "High stroke-classification accuracy establishes that classifier confidence is a valid proxy for biomechanical stroke quality.",
+      "location": {
+        "path": "wiki/concepts/Temporal-stroke-classification.md",
+        "anchor": "Reusable distinction"
+      },
+      "risk": "high",
+      "assessment": "unsupported",
+      "confidence": "low",
+      "evidence": [],
+      "reviewed_at": null,
+      "notes": "No staged source validates this equivalence; the available sources distinguish classification from quality and biomechanics."
+    },
+    "clm-2d-table-tennis-accuracy": {
+      "text": "The gait-study accuracy values demonstrate that the project pose estimator is accurate enough for fast table-tennis stroke biomechanics.",
+      "location": {
+        "path": "wiki/concepts/2D-pose-estimation-validation.md",
+        "anchor": "Boundary"
+      },
+      "risk": "high",
+      "assessment": "unsupported",
+      "confidence": "low",
+      "evidence": [
+        {
+          "source_id": "src-6145fc661c37f7542aa0",
+          "relation": "supports",
+          "locator": "Conclusions"
+        }
+      ],
+      "reviewed_at": null,
+      "notes": "The source is healthy gait validation, not table-tennis validation; transfer is explicitly bounded."
+    },
+    "clm-validation-vs-generalization": {
+      "text": "The within-dataset validation result and unseen-player results provide equivalent evidence of generalization.",
+      "location": {
+        "path": "wiki/sources/Table-tennis-stroke-recognition-using-2D-pose.md",
+        "anchor": "Limitations and contradictions"
+      },
+      "risk": "normal",
+      "assessment": "contested",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "src-d32638ffc45fab2cc115",
+          "relation": "supports",
+          "locator": "Abstract and Section 6"
+        },
+        {
+          "source_id": "src-d32638ffc45fab2cc115",
+          "relation": "contradicts",
+          "locator": "Section 5.2: 98.72% for Player A versus 88.81% for Player B"
+        }
+      ],
+      "reviewed_at": "2026-09-18",
+      "notes": "The same source contains the apparent tension; it is preserved rather than resolved."
+    },
+    "clm-poseaug-cross-scenario": {
+      "text": "In its reported experiments, PoseAug improved cross-scenario 3D pose-estimation results on MPI-INF-3DHP and 3DPW for tested estimators.",
+      "location": {
+        "path": "wiki/sources/PoseAug-differentiable-pose-augmentation-framework-for-3D-pose-estimation.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-14824ad4f3564a82d190",
+          "relation": "supports",
+          "locator": "Sections 4.2-4.3; Tables 2-4"
+        }
+      ],
+      "reviewed_at": "2026-10-08",
+      "notes": "This is 3D pose-estimation evidence, not table-tennis classification evidence."
+    },
+    "clm-ltc-longer-context": {
+      "text": "In the UCF101 and HMDB51 experiments, longer temporal-convolution inputs generally improved action recognition over 16-frame inputs, with gains varying by setup and action.",
+      "location": {
+        "path": "wiki/sources/Long-term-temporal-convolutions-for-action-recognition.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-d7fae439171d00585519",
+          "relation": "supports",
+          "locator": "Section 4.2; Tables 2-3"
+        }
+      ],
+      "reviewed_at": "2026-10-08"
+    },
+    "clm-transferability-task-distance": {
+      "text": "In the paper's ImageNet class-split experiments, transferability declined with layer depth and task dissimilarity, while frozen middle layers also showed co-adaptation effects.",
+      "location": {
+        "path": "wiki/sources/How-transferable-are-features-in-deep-neural-networks.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-5c3965aefa2f70be322b",
+          "relation": "supports",
+          "locator": "Sections 4.1-4.2 and Conclusion"
+        }
+      ],
+      "reviewed_at": "2026-10-08"
+    },
+    "clm-blazepose-mobile-inference": {
+      "text": "The BlazePose paper reports 33 body keypoints and more than 30 frames per second on a Pixel 2 in its single-person setting.",
+      "location": {
+        "path": "wiki/sources/BlazePose-on-device-real-time-body-pose-tracking.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-e46626751a83bd9d7247",
+          "relation": "supports",
+          "locator": "Abstract and Sections 2-3"
+        }
+      ],
+      "reviewed_at": "2026-10-08",
+      "notes": "Paper-specific device and dataset result."
+    },
+    "clm-t3-single-player-results": {
+      "text": "In the T3 pilot's reported 10-fold cross-validation, smartphone-only accuracy was 51.0%, Kinect-only 63.9%, and combined-sensor accuracy 62.1% across 510 strokes from one player.",
+      "location": {
+        "path": "wiki/sources/Table-tennis-tutor-multimodal-forehand-stroke-classification.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-df8203dbf82df178c7ce",
+          "relation": "supports",
+          "locator": "Sections 3.1, 3.7, and 4.1"
+        }
+      ],
+      "reviewed_at": "2026-10-08",
+      "notes": "The methods also mention an 85/15 split; the results discuss 10-fold cross-validation. One participant limits generalization."
+    },
+    "clm-multilabel-player-heldout-result": {
+      "text": "For ST-GCN using 3D joint coordinates, the multi-label method reports 87.7% validation accuracy and 69.3% accuracy on a test split of players excluded from training and validation.",
+      "location": {
+        "path": "wiki/sources/Stroke-classification-in-table-tennis-as-a-multi-label-task.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-300def5d3c2790629843",
+          "relation": "supports",
+          "locator": "Sections 4.3-4.4; Tables 7-8"
+        }
+      ],
+      "reviewed_at": "2026-10-08",
+      "notes": "Reported test split: 166 strokes from 8 players; results are specific to this dataset and model."
+    },
+    "clm-augmentation-cannot-invent-missing-class": {
+      "text": "The image-augmentation survey cautions that augmentation cannot create a target class absent from the original training data, and that transformations require task-specific label-preservation checks.",
+      "location": {
+        "path": "wiki/concepts/Data-augmentation-and-domain-generalization.md",
+        "anchor": "Synthesis"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-728998f00826b920aeb4",
+          "relation": "supports",
+          "locator": "Image Data Augmentation Techniques; Discussion and Conclusion"
+        }
+      ],
+      "reviewed_at": "2026-10-08"
+    },
+    "clm-mediaeval-historical-terms": {
+      "text": "The MediaEval 2021 task paper reports dataset-specific use conditions, including that some players could remain identifiable and a data-destruction deadline of 2022-10-01.",
+      "location": {
+        "path": "wiki/sources/Sports-video-fine-grained-table-tennis-stroke-detection-classification.md",
+        "anchor": "Limitations and terms"
+      },
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-b97abd4a9df28843a1c2",
+          "relation": "supports",
+          "locator": "Section 4"
+        }
+      ],
+      "reviewed_at": "2026-10-08",
+      "notes": "Historical statement in a 2021 task paper only; it does not establish current access terms, permissions, or legal obligations."
+    },
+    "clm-two-stream-detection-baseline": {
+      "text": "The MediaEval 2021 two-stream method reported lower test detection mAP and global IoU than the supplied baseline.",
+      "location": {
+        "path": "wiki/sources/Two-stream-network-stroke-detection-table-tennis.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-f60e1be6e1085675b1c4",
+          "relation": "supports",
+          "locator": "Results and Analysis"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "Reported 0.00124 mAP and 0.0700 global IoU versus baseline values 0.0173 and 0.144."
+    },
+    "clm-computers-accuracy-conflict": {
+      "text": "The table-tennis action-recognition paper reports 99.85% average accuracy on its dataset.",
+      "location": {
+        "path": "wiki/sources/Player-performance-analysis-table-tennis-action-recognition.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "contested",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-26c99aa2122174447d16",
+          "relation": "supports",
+          "locator": "Abstract"
+        },
+        {
+          "source_id": "src-26c99aa2122174447d16",
+          "relation": "contradicts",
+          "locator": "Sections 2 and 4"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "The paper also reports 96%; preserve the internal discrepancy rather than selecting a score."
+    },
+    "clm-convlstm-test-generalization": {
+      "text": "The ConvLSTM study reports weaker global test performance than its peak training and validation accuracy and states that it did not generalize effectively.",
+      "location": {
+        "path": "wiki/sources/ConvLSTM-table-tennis-stroke-classification.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-fb25e506267f3d8e5bfc",
+          "relation": "supports",
+          "locator": "Results and Analysis; Discussion and Outlook"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "Reported maxima: 97% training, 98.8% validation, and 81.4% highest global accuracy across runs."
+    },
+    "clm-skeleton-augmentation-context": {
+      "text": "In the compared 3D skeleton datasets, augmentation effects varied by dataset, model, and action, and some transformations reduced performance.",
+      "location": {
+        "path": "wiki/sources/Skeleton-action-recognition-data-augmentation-study.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-f222cf877b3aabe27cf1",
+          "relation": "supports",
+          "locator": "Sections 3-5"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "The study does not evaluate table-tennis pose sequences."
+    },
+    "clm-posenet-mediaeval-improvement": {
+      "text": "The MediaEval 2020 PoseNet-assisted classifier reports up to a 4.8 percentage-point improvement over its baseline.",
+      "location": {
+        "path": "wiki/sources/Pose-estimation-table-tennis-stroke-classification-MediaEval2020.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-2ac11660d571ab380078",
+          "relation": "supports",
+          "locator": "Abstract and Discussion"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "All 755 training actions were used; the paper did not reserve validation data."
+    },
+    "clm-sports-pose-validation-error": {
+      "text": "In a five-participant validation study, mean angular error was 9.7 +/- 4.7 degrees for athletic movements and 9.0 +/- 3.3 degrees for sports movements, with elbow angles generally most erroneous.",
+      "location": {
+        "path": "wiki/sources/Sports-pose-estimation-validation-study.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-2b5f9b9954969a896003",
+          "relation": "supports",
+          "locator": "Abstract and Results"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "The sports set included simulated tennis, not table tennis."
+    },
+    "clm-sport-hpe-live-validation": {
+      "text": "The 2025 systematic review reports that 12 of its 50 included studies validated pose-estimation algorithms with live participants.",
+      "location": {
+        "path": "wiki/sources/Deep-learning-human-pose-estimation-in-sport-review-2025.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-d776d8e2db5b08a771c6",
+          "relation": "supports",
+          "locator": "Results"
+        }
+      ],
+      "reviewed_at": "2026-10-09"
+    },
+    "clm-sport-hpe-longitudinal-evidence": {
+      "text": "The 2025 systematic review found no longitudinal studies empirically testing long-term effects of pose-estimation tools on athlete development.",
+      "location": {
+        "path": "wiki/sources/Deep-learning-human-pose-estimation-in-sport-review-2025.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-d776d8e2db5b08a771c6",
+          "relation": "supports",
+          "locator": "Key Points and Discussion"
+        }
+      ],
+      "reviewed_at": "2026-10-09"
+    },
+    "clm-camera-hpe-public-data": {
+      "text": "The 2021 camera-based pose-estimation review found limited public data for robust evaluation across sports and physical-exercise contexts.",
+      "location": {
+        "path": "wiki/sources/Camera-based-pose-estimation-sport-review-2021.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-9326ff848fdfa5523fb3",
+          "relation": "supports",
+          "locator": "Abstract and Discussion"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "The review retained 20 papers and used one reviewer; malformed extracted tables were not used for table-level claims."
+    },
+    "clm-mediaeval20-classification-scope": {
+      "text": "The MediaEval 2020 task defines 20 table-tennis stroke classes and supplies temporal boundaries for classification.",
+      "location": {
+        "path": "wiki/sources/Sports-video-classification-table-tennis-MediaEval2020.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-1d07f767af84c731183d",
+          "relation": "supports",
+          "locator": "Sections 3-5"
+        }
+      ],
+      "reviewed_at": "2026-10-09"
+    },
+    "clm-mediaeval20-historical-terms": {
+      "text": "The MediaEval 2020 task paper states that its dataset-use agreement required destruction of the data by 2021-10-01.",
+      "location": {
+        "path": "wiki/sources/Sports-video-classification-table-tennis-MediaEval2020.md",
+        "anchor": "Limitations and terms"
+      },
+      "risk": "high",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-1d07f767af84c731183d",
+          "relation": "supports",
+          "locator": "Section 2"
+        }
+      ],
+      "reviewed_at": "2026-10-09",
+      "notes": "Historical paper text only; it does not establish current permissions or obligations."
+    },
+    "clm-adam-adaptive-moments": {
+      "text": "Adam adapts parameter-wise updates using exponential moving averages of first and second stochastic-gradient moments and corrects their initialization bias.",
+      "location": {
+        "path": "wiki/sources/Adam-method-stochastic-optimization.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-cc85e0b271f953b9129a",
+          "relation": "supports",
+          "locator": "Abstract and Section 2"
+        },
+        {
+          "source_id": "src-cc85e0b271f953b9129a",
+          "relation": "supports",
+          "locator": "Section 3"
+        }
+      ],
+      "reviewed_at": "2026-11-03"
+    },
+    "clm-tcn-generic-sequence-benchmarks": {
+      "text": "Across the generic sequence-modeling benchmarks tested, Bai et al. report that their TCN outperformed canonical LSTM/GRU baselines and exhibited longer effective memory; this is not direct evidence of table-tennis performance.",
+      "location": {
+        "path": "wiki/entities/Temporal-Convolutional-Network.md",
+        "anchor": "Foundational formulation"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-96a89b862ed75443bba6",
+          "relation": "supports",
+          "locator": "Abstract and Sections 3-4"
+        },
+        {
+          "source_id": "src-96a89b862ed75443bba6",
+          "relation": "supports",
+          "locator": "Sections 5-6"
+        }
+      ],
+      "reviewed_at": "2026-11-03",
+      "notes": "The paper's benchmarks do not evaluate this project's table-tennis data."
+    },
+    "clm-pose-estimator-benchmark-dependent": {
+      "text": "Pose-estimator rankings are benchmark-dependent: Jo and Kim report PoseNet's highest average accuracy and MoveNet Lightning's fastest timing, while Chung et al. report MoveNet's highest overall average PDJ in their evaluation.",
+      "location": {
+        "path": "wiki/concepts/2D-pose-estimation-validation.md",
+        "anchor": "Comparative library evidence"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-67135a5baee184a18ca5",
+          "relation": "supports",
+          "locator": "Abstract and Tables 3-4"
+        },
+        {
+          "source_id": "src-2268333468b669d4aec9",
+          "relation": "supports",
+          "locator": "Sections 3-5 and Table 6"
+        }
+      ],
+      "reviewed_at": "2026-11-03",
+      "notes": "The studies use different datasets, evaluation measures, and protocols; they do not establish a universal ranking or directly validate table-tennis footage."
+    },
+    "clm-random-forest-strength-correlation": {
+      "text": "Breiman's random-forest analysis relates generalization error to tree strength and correlation among tree predictors, with lower correlation relative to strength associated with a tighter error bound.",
+      "location": {
+        "path": "wiki/sources/Random-forests-Breiman-2001.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-ce0e0c4340e1c5abee19",
+          "relation": "supports",
+          "locator": "Abstract and Section 2"
+        }
+      ],
+      "reviewed_at": "2026-11-03",
+      "notes": "This theoretical relationship does not predict performance for a particular project dataset or implementation."
+    },
+    "clm-svm-soft-margin-kernel": {
+      "text": "Cortes and Vapnik extend support-vector networks to non-separable training data using soft margins and a maximum-margin decision function based on feature-space inner products.",
+      "location": {
+        "path": "wiki/sources/Support-vector-networks-Cortes-Vapnik-1995.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "accepted",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-28d79020a08752af9ddf",
+          "relation": "supports",
+          "locator": "Abstract and Sections 1-3"
+        }
+      ],
+      "reviewed_at": "2026-11-03",
+      "notes": "The paper does not evaluate the project's multiclass SVM pipeline or pose features."
+    },
+    "clm-joint-angle-viewpoint-distance-invariance": {
+      "text": "Schlegel et al. report that joint-angle features are independent of camera viewpoint (rotation and distance) and of the performing subject, and that their joint-angle model's accuracy stays unchanged under random rotations of up to ±0.8 rad on NTU RGB+D, where keypoint accuracy drops from 0.8293 to 0.4730.",
+      "location": {
+        "path": "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-5999d4babfe156fbaad9",
+          "relation": "supports",
+          "locator": "Section 4; Table 2 (rotation rows)"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "notes": "Single source; the invariance claim is the authors' own. Scope is viewpoint and camera distance only; not tested for player position or scale in the image."
+    },
+    "clm-joint-angle-similar-pose-performance": {
+      "text": "On the harder Skeletics-152 subset, Schlegel et al. report that joint-angle models outperform keypoint models for classes with very similar poses, while on low-quality NTU RGB+D data they report angle models as inferior.",
+      "location": {
+        "path": "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md",
+        "anchor": "Findings"
+      },
+      "risk": "normal",
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "source_id": "src-5999d4babfe156fbaad9",
+          "relation": "supports",
+          "locator": "Section 4.2; Appendix B"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "notes": "Benchmark-specific comparison by the authors; no independent replication in the vault."
+    },
+    "clm-joint-angle-image-position-invariance": {
+      "text": "Joint-angle features are invariant to the position of the player within the image.",
+      "location": {
+        "path": "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md",
+        "anchor": "Limitations"
+      },
+      "risk": "normal",
+      "assessment": "unsupported",
+      "confidence": "low",
+      "evidence": [],
+      "reviewed_at": "2026-12-04",
+      "notes": "Schlegel et al. define invariance to rotation, camera viewpoint and distance, and subject; they do not test translation of the player within the image. Do not cite for position invariance."
+    },
+    "clm-joint-angle-table-tennis-applicability": {
+      "text": "Joint-angle representations have been shown to perform well for table-tennis stroke recognition.",
+      "location": {
+        "path": "wiki/sources/Joint-angles-action-recognition-Schlegel-2024.md",
+        "anchor": "Limitations"
+      },
+      "risk": "normal",
+      "assessment": "unsupported",
+      "confidence": "low",
+      "evidence": [],
+      "reviewed_at": "2026-12-04",
+      "notes": "No table-tennis data are used in the source (Berkeley MHAD, Skeletics-152, NTU RGB+D)."
+    }
+  }
+}

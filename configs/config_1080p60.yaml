@@ -1,0 +1,323 @@
+# Table Tennis Stroke Classification - Configuration File
+# This file centralizes all hyperparameters and paths
+
+project:
+  name: "Table Tennis Stroke Classification"
+  version: "1.0.0"
+  description: "Computer Vision & ML for automatic stroke type classification"
+  author: "Research Team"
+  created: "2026-03-11"
+
+# ============================================================================
+# PATHS & DIRECTORIES
+# ============================================================================
+paths:
+  data:
+    raw_videos: "data/videos"
+    poses: "data/poses"
+    metadata: "data/metadata"
+    processed: "data/processed"
+    
+  outputs:
+    models: "models"
+    results: "results"
+    metrics: "results/metrics"
+    visualizations: "results/visualizations"
+    explainability: "results/explainability"
+    reports: "results/reports"
+    
+  notebooks: "notebooks"
+  tests: "tests"
+
+# ============================================================================
+# DATA CONFIGURATION
+# ============================================================================
+data:
+  # Active stroke types
+  stroke_types:
+    - "vh_counter"
+    - "bh_konter"
+    - "vh_topspin"
+    - "bh_topspin"
+
+  # Clip folders mapped to stroke labels
+  clip_sources:
+    "data/processed/clips/angle_1/VH_counter/BH_side": "vh_counter"
+    "data/processed/clips/angle_1/VH_counter/VH_side": "vh_counter"
+    "data/processed/clips/angle_1/BH_counter/BH_side": "bh_konter"
+    "data/processed/clips/angle_1/BH_counter/VH_side": "bh_konter"
+    "data/processed/clips/angle_1/VH_topspin/BH_side": "vh_topspin"
+    "data/processed/clips/angle_1/VH_topspin/VH_side": "vh_topspin"
+    "data/processed/clips/angle_1/BH_topspin/BH_side": "bh_topspin"
+    "data/processed/clips/angle_1/BH_topspin/VH_side": "bh_topspin"
+    "data/processed/clips/angle_2/VH_counter/BH_side": "vh_counter"
+    "data/processed/clips/angle_2/VH_counter/VH_side": "vh_counter"
+    "data/processed/clips/angle_2/BH_counter/BH_side": "bh_konter"
+    "data/processed/clips/angle_2/BH_counter/VH_side": "bh_konter"
+    "data/processed/clips/angle_2/VH_topspin/BH_side": "vh_topspin"
+    "data/processed/clips/angle_2/VH_topspin/VH_side": "vh_topspin"
+    "data/processed/clips/angle_2/BH_topspin/BH_side": "bh_topspin"
+    "data/processed/clips/angle_2/BH_topspin/VH_side": "bh_topspin"
+    # Held-out generalization player — test-only, never merged into splits.json.
+    "data/processed/clips/unknown_player/VH_counter": "vh_counter"
+    "data/processed/clips/unknown_player/VH_topspin": "vh_topspin"
+    "data/processed/clips/unknown_player/BH_counter": "bh_konter"
+    "data/processed/clips/unknown_player/BH_topspin": "bh_topspin"
+  
+  # Video preprocessing
+  video:
+    target_width: 1920
+    target_height: 1080
+    target_fps: 60
+    codec: "mp4v"
+    
+  # Frame extraction
+  frame_extraction:
+    method: "all"  # "all" | "sample" (one per N frames)
+    sample_rate: 1  # if sample method, extract every Nth frame
+    
+  # Dataset split
+  # Fixed hold-out partitions; hyperparameter CV runs only on train.
+  split:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+    random_state: 42
+    stratified: true  # maintain class balance in splits
+
+  # Acceptance target
+  min_clips_per_class: 50
+
+# ============================================================================
+# POSE ESTIMATION CONFIGURATION
+# ============================================================================
+pose_estimation:
+  # Model selection
+  model: "mediapipe"  # "mediapipe" | "movenet"
+  
+  # MediaPipe specific
+  mediapipe:
+    static_image_mode: false
+    model_complexity: 1  # 0=lite, 1=full, 2=heavy
+    smooth_landmarks: true
+    min_detection_confidence: 0.5
+    min_tracking_confidence: 0.5
+    
+  # Keypoint validation
+  validation:
+    confidence_threshold: 0.5
+    quality_threshold: 0.7
+    temporal_smoothing: true
+    smoothing_window: 5  # frames
+    interpolate_missing: true
+    max_gap_interpolate: 3  # frames
+
+# ============================================================================
+# FEATURE ENGINEERING CONFIGURATION
+# ============================================================================
+feature_engineering:
+  # Classical-ML experiment scope.
+  model_input:
+    active_feature_set: "angles"
+    expected_feature_count: 45
+    rationale: "Simple, interpretable baseline before higher-dimensional feature sets."
+    deferred_feature_sets:
+      - name: "angles_velocity_trajectory"
+        expected_feature_count: 140
+        rationale: "Evaluate after the 45-feature baseline is reproducible."
+
+  # Temporal window for aggregation
+  window_size: 15  # frames (~0.5s at 30 FPS)
+  
+  # Features to compute
+  features:
+    angles: true
+    velocities: true
+    trajectories: true
+    body_rotation: true
+    
+  # Angle definitions (in degrees)
+  angles:
+    right_shoulder: true
+    right_elbow: true
+    right_hip: true
+    right_knee: true
+    left_shoulder: true
+    left_elbow: true
+    torso_tilt: true
+    
+  # Velocity computations
+  velocities:
+    angular_velocity: true
+    angular_acceleration: true
+    linear_velocity: true
+    
+  # Trajectory features
+  trajectories:
+    wrist_displacement: true
+    wrist_acceleration: true
+    hand_distance: true
+    
+  # Temporal aggregation statistics
+  aggregation:
+    methods:
+      - "mean"
+      - "std"
+      - "min"
+      - "max"
+      - "slope"  # linear trend
+    
+  # Feature normalization
+  normalization:
+    method: "standardscaler"  # "standardscaler" | "minmax" | "robust"
+    fit_on_train: true
+    save_scaler: "models/feature_scaler.pkl"
+
+# ============================================================================
+# MODEL TRAINING CONFIGURATION
+# ============================================================================
+models:
+  # Baseline models to train
+  baselines:
+    - "logistic_regression"
+    - "random_forest"
+    - "svm"
+  
+  # Logistic Regression
+  logistic_regression:
+    penalty: "l2"
+    C: [0.001, 0.01, 0.1, 1, 10]  # inverse regularization strength
+    solver: "lbfgs"
+    max_iter: 1000
+    
+  # Random Forest
+  random_forest:
+    n_estimators: [100, 200, 300]
+    max_depth: [5, 10, 15, 20, None]
+    min_samples_split: [2, 5]
+    min_samples_leaf: [1, 2]
+    random_state: 42
+    n_jobs: -1
+    
+  # Support Vector Machine
+  svm:
+    kernel: "rbf"
+    C: [0.1, 1, 10, 100]
+    gamma: ["scale", "auto", 0.001, 0.01]
+    random_state: 42
+  
+  # Hyperparameter tuning
+  tuning:
+    method: "gridsearch"  # "gridsearch" | "randomsearch"
+    cv_folds: 5
+    cv_strategy: "stratified"
+    scoring: "f1_weighted"
+    n_jobs: -1
+    verbose: 1
+    
+  # Training parameters
+  training:
+    random_state: 42
+    test_size: 0.15
+    val_size: 0.15
+
+# ============================================================================
+# MODEL EVALUATION CONFIGURATION
+# ============================================================================
+evaluation:
+  metrics:
+    - "accuracy"
+    - "precision_weighted"
+    - "recall_weighted"
+    - "f1_weighted"
+    - "confusion_matrix"
+    - "roc_auc_weighted"
+    - "per_class_metrics"
+    
+  cross_validation:
+    enabled: true
+    n_splits: 5
+    strategy: "stratified"
+    
+  visualization:
+    confusion_matrix: true
+    roc_curves: true
+    precision_recall_curves: true
+    feature_importance: true
+
+# ============================================================================
+# EXPLAINABILITY CONFIGURATION
+# ============================================================================
+explainability:
+  methods:
+    - "feature_importance_permutation"
+    - "feature_importance_drop"
+    - "shap_values"
+    
+  shap:
+    explainer_type: "tree"  # "tree" for RF, "kernel" for general
+    num_samples: 100  # for Kernel explainer
+    
+  feature_importance:
+    compute_permutation: true
+    compute_drop: true
+    n_repeats: 10
+    
+  visualization:
+    top_n_features: 15
+    generate_waterfall: true
+    generate_force_plots: true
+    generate_summary_plot: true
+
+# ============================================================================
+# VISUALIZATION CONFIGURATION
+# ============================================================================
+visualization:
+  # Pose visualization
+  pose_viz:
+    skeleton_color: [0, 255, 0]  # BGR
+    joint_radius: 5
+    connection_width: 2
+    confidence_threshold: 0.5
+    
+  # Plot settings
+  matplotlib:
+    style: "seaborn-v0_8-darkgrid"
+    figsize: [12, 8]
+    dpi: 100
+    
+  # Color schemes
+  colors:
+    forehand_topspin: "#FF6B6B"
+    backhand_topspin: "#4ECDC4"
+    block: "#45B7D1"
+    push: "#FFA07A"
+    smash: "#FFD93D"
+
+# ============================================================================
+# LOGGING CONFIGURATION
+# ============================================================================
+logging:
+  level: "INFO"  # DEBUG | INFO | WARNING | ERROR | CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/pipeline.log"
+  console: true
+
+# ============================================================================
+# SYSTEM CONFIGURATION
+# ============================================================================
+system:
+  random_seed: 42
+  num_workers: 4
+  batch_size: 32
+  device: "cpu"  # "cpu" | "cuda" (if GPU available)
+  verbose: true
+
+# ============================================================================
+# EXPERIMENT TRACKING
+# ============================================================================
+experiments:
+  track_results: true
+  save_artifacts: true
+  log_directory: "results/experiments"
+  timestamp_experiments: true

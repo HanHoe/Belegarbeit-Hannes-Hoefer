@@ -1,0 +1,195 @@
+{
+  "labels": [
+    "bh_konter",
+    "bh_topspin",
+    "vh_counter",
+    "vh_topspin"
+  ],
+  "seed": 2,
+  "best_val_macro_f1": 0.9660633484162896,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 11.30065980083064,
+      "val_accuracy": 0.36666666666666664,
+      "val_macro_f1": 0.29945054945054944
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 5.688387456693147,
+      "val_accuracy": 0.4,
+      "val_macro_f1": 0.3474607234198027
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 3.2591651952580403,
+      "val_accuracy": 0.7333333333333333,
+      "val_macro_f1": 0.7306848852901484
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 3.044433613356791,
+      "val_accuracy": 0.8,
+      "val_macro_f1": 0.7995843166121803
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 1.4955957853480388,
+      "val_accuracy": 0.8,
+      "val_macro_f1": 0.8035287081339713
+    },
+    {
+      "epoch": 6.0,
+      "train_loss": 0.8887724021547719,
+      "val_accuracy": 0.8666666666666667,
+      "val_macro_f1": 0.8621489621489622
+    },
+    {
+      "epoch": 7.0,
+      "train_loss": 1.0054609471637952,
+      "val_accuracy": 0.9666666666666667,
+      "val_macro_f1": 0.9660633484162896
+    },
+    {
+      "epoch": 8.0,
+      "train_loss": 1.1035085481248403,
+      "val_accuracy": 0.8,
+      "val_macro_f1": 0.7937944408532644
+    },
+    {
+      "epoch": 9.0,
+      "train_loss": 0.9742426609522418,
+      "val_accuracy": 0.8333333333333334,
+      "val_macro_f1": 0.8284750337381916
+    },
+    {
+      "epoch": 10.0,
+      "train_loss": 0.81187536057673,
+      "val_accuracy": 0.9666666666666667,
+      "val_macro_f1": 0.9660633484162896
+    },
+    {
+      "epoch": 11.0,
+      "train_loss": 0.5347286175544325,
+      "val_accuracy": 0.9,
+      "val_macro_f1": 0.899579831932773
+    },
+    {
+      "epoch": 12.0,
+      "train_loss": 0.5645469062422451,
+      "val_accuracy": 0.9,
+      "val_macro_f1": 0.8809523809523809
+    }
+  ],
+  "test": {
+    "labels": [
+      "bh_konter",
+      "bh_topspin",
+      "vh_counter",
+      "vh_topspin"
+    ],
+    "accuracy": 0.875,
+    "macro_f1": 0.8767156862745098,
+    "per_class": {
+      "bh_konter": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058
+      },
+      "bh_topspin": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      "vh_counter": {
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.875
+      },
+      "vh_topspin": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      }
+    },
+    "per_class_precision": {
+      "bh_konter": 1.0,
+      "bh_topspin": 0.875,
+      "vh_counter": 0.7777777777777778,
+      "vh_topspin": 0.875
+    },
+    "per_class_recall": {
+      "bh_konter": 0.7,
+      "bh_topspin": 1.0,
+      "vh_counter": 1.0,
+      "vh_topspin": 0.875
+    },
+    "per_class_f1": {
+      "bh_konter": 0.8235294117647058,
+      "bh_topspin": 0.9333333333333333,
+      "vh_counter": 0.875,
+      "vh_topspin": 0.875
+    },
+    "confusion_matrix": [
+      [
+        7,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        7
+      ]
+    ]
+  },
+  "checkpoint": "C:\\develop\\Belegarbeit\\results\\epic11\\A\\seed2\\tcn\\checkpoints\\best_tcn.pt",
+  "test_eval_ids": [
+    "bh_konter_bh_019",
+    "bh_konter_bh_021",
+    "bh_konter_bh_023",
+    "bh_konter_bh_025",
+    "bh_konter_bh_027",
+    "bh_konter_bh_029",
+    "bh_konter_vh_094",
+    "bh_konter_vh_096",
+    "bh_konter_vh_098",
+    "bh_konter_vh_100",
+    "bh_topspin_bh_159",
+    "bh_topspin_bh_161",
+    "bh_topspin_bh_171",
+    "bh_topspin_vh_221",
+    "bh_topspin_vh_223",
+    "bh_topspin_vh_225",
+    "bh_topspin_vh_227",
+    "vh_counter_bh_096",
+    "vh_counter_bh_098",
+    "vh_counter_vh_031",
+    "vh_counter_vh_033",
+    "vh_counter_vh_035",
+    "vh_counter_vh_039",
+    "vh_counter_vh_042",
+    "vh_topspin_bh_083",
+    "vh_topspin_bh_085",
+    "vh_topspin_bh_087",
+    "vh_topspin_bh_089",
+    "vh_topspin_vh_018",
+    "vh_topspin_vh_020",
+    "vh_topspin_vh_022",
+    "vh_topspin_vh_025"
+  ]
+}
